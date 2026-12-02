@@ -13,7 +13,7 @@ export default function AdminLoginPage() {
 
   // Forgot Password flow state: "login" | "email" | "otp" | "reset"
   const [mode, setMode] = useState<"login" | "email" | "otp" | "reset">("login");
-  const [email, setEmail] = useState("");
+  const [maskedEmail, setMaskedEmail] = useState("wd************t@gmail.com");
   const [otp, setOtp] = useState("");
   const [newPassword, setNewPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
@@ -64,11 +64,12 @@ export default function AdminLoginPage() {
       const res = await fetch("/api/admin/forgot-password", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action: "send-otp", email }),
+        body: JSON.stringify({ action: "send-otp" }),
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data?.error || "Failed to send OTP");
-      setSuccessMsg(data.message || "OTP sent to your email!");
+      if (data.maskedEmail) setMaskedEmail(data.maskedEmail);
+      setSuccessMsg(data.message || "OTP sent to your registered admin email!");
       setMode("otp");
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : "Error sending OTP");
@@ -86,7 +87,7 @@ export default function AdminLoginPage() {
       const res = await fetch("/api/admin/forgot-password", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action: "verify-otp", email, otp }),
+        body: JSON.stringify({ action: "verify-otp", otp }),
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data?.error || "Invalid OTP");
@@ -115,7 +116,7 @@ export default function AdminLoginPage() {
       const res = await fetch("/api/admin/forgot-password", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action: "reset-password", email, otp, newPassword }),
+        body: JSON.stringify({ action: "reset-password", otp, newPassword }),
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data?.error || "Failed to reset password");
@@ -132,10 +133,21 @@ export default function AdminLoginPage() {
     }
   };
 
-  const switchMode = (newMode: "login" | "email" | "otp" | "reset") => {
+  const switchMode = async (newMode: "login" | "email" | "otp" | "reset") => {
     setError(null);
     setSuccessMsg(null);
     setMode(newMode);
+    if (newMode === "email") {
+      try {
+        const res = await fetch("/api/admin/forgot-password");
+        if (res.ok) {
+          const data = await res.json();
+          if (data.maskedEmail) setMaskedEmail(data.maskedEmail);
+        }
+      } catch {
+        // keep fallback masked email
+      }
+    }
   };
 
   return (
@@ -145,8 +157,8 @@ export default function AdminLoginPage() {
         <h1 className="admin-login-title">PROPVISTA Admin</h1>
         <p className="admin-login-subtitle">
           {mode === "login" && "Enter administrative password to manage real estate contents"}
-          {mode === "email" && "Enter your admin email to receive a 6-digit reset OTP"}
-          {mode === "otp" && `Enter the 6-digit OTP sent to ${email}`}
+          {mode === "email" && "We will send a 6-digit reset OTP to your registered admin email"}
+          {mode === "otp" && `Enter the 6-digit OTP sent to ${maskedEmail}`}
           {mode === "reset" && "Create a new password for your admin account"}
         </p>
 
@@ -209,7 +221,7 @@ export default function AdminLoginPage() {
                 id="password"
                 type="password"
                 className="admin-input"
-                placeholder="admin123 or Madhav@123"
+                placeholder="Enter admin password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 required
@@ -231,19 +243,27 @@ export default function AdminLoginPage() {
         {mode === "email" && (
           <form onSubmit={handleSendOtp}>
             <div className="admin-form-group" style={{ textAlign: "left" }}>
-              <label className="admin-label" htmlFor="reset-email">
-                Admin Email Address
+              <label className="admin-label">
+                Registered Admin Email
               </label>
-              <input
-                id="reset-email"
-                type="email"
+              <div
                 className="admin-input"
-                placeholder="admin@example.com"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                required
-                autoFocus
-              />
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                  background: "rgba(255,255,255,0.04)",
+                  color: "var(--adm-accent)",
+                  fontWeight: 600,
+                  letterSpacing: "0.5px",
+                  cursor: "default",
+                }}
+              >
+                <span>{maskedEmail}</span>
+                <span style={{ fontSize: "11px", color: "var(--adm-text-dim)", fontWeight: 400 }}>
+                  Verified
+                </span>
+              </div>
             </div>
 
             <button
@@ -386,16 +406,6 @@ export default function AdminLoginPage() {
             </button>
           </form>
         )}
-
-        <p
-          style={{
-            marginTop: "24px",
-            fontSize: "12px",
-            color: "var(--adm-text-dim)",
-          }}
-        >
-          Default PIN/Password: <strong style={{ color: "var(--adm-accent)" }}>admin123</strong> or <strong style={{ color: "var(--adm-accent)" }}>Madhav@123</strong>
-        </p>
       </div>
     </div>
   );

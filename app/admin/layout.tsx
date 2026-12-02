@@ -80,6 +80,7 @@ export default function AdminLayout({
 
   const navLinks = [
     { href: "/admin", label: "Dashboard", icon: "📊" },
+    { href: "/admin/bookings", label: "Bookings", icon: "📅" },
     { href: "/admin/hero", label: "Homepage Content", icon: "🏠" },
     { href: "/admin/categories", label: "Category Pages (4)", icon: "🏛️" },
     { href: "/admin/selection", label: "Selection Cards", icon: "🗂️" },

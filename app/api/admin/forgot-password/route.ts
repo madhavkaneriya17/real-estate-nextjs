@@ -6,6 +6,7 @@ export const dynamic = "force-dynamic";
 
 const OTP_PATH = path.join(process.cwd(), "data", "admin-otp.json");
 const CONFIG_PATH = path.join(process.cwd(), "data", "admin-config.json");
+const DEFAULT_ADMIN_EMAIL = "wd28.department@gmail.com";
 
 interface OtpRecord {
   otp?: string;
@@ -18,35 +19,42 @@ interface AdminConfig {
   updatedAt?: string;
 }
 
+function getAdminEmail(): string {
+  return (process.env.ADMIN_EMAIL || DEFAULT_ADMIN_EMAIL).trim().toLowerCase();
+}
+
+function maskEmail(email: string): string {
+  const [local, domain] = email.split("@");
+  if (!local || !domain) return email;
+  if (local.length <= 2) {
+    return `${local[0]}***@${domain}`;
+  }
+  const first = local.slice(0, 2);
+  const last = local.slice(-1);
+  const stars = "*".repeat(Math.max(4, local.length - 3));
+  return `${first}${stars}${last}@${domain}`;
+}
+
+export async function GET() {
+  const adminEmail = getAdminEmail();
+  return NextResponse.json({
+    maskedEmail: maskEmail(adminEmail),
+  });
+}
+
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
-    const { action, email, otp, newPassword } = body;
+    const { action, otp, newPassword } = body;
+    const adminEmail = getAdminEmail();
 
     if (action === "send-otp") {
-      if (!email || typeof email !== "string" || !email.includes("@")) {
-        return NextResponse.json(
-          { error: "Please enter a valid email address." },
-          { status: 400 }
-        );
-      }
-
-      const normalizedEmail = email.trim().toLowerCase();
-      const allowedEmail = process.env.ADMIN_EMAIL?.trim().toLowerCase();
-
-      if (allowedEmail && normalizedEmail !== allowedEmail) {
-        return NextResponse.json(
-          { error: "This email is not authorized for admin password reset." },
-          { status: 403 }
-        );
-      }
-
       const resendApiKey = process.env.RESEND_API_KEY;
       if (!resendApiKey) {
         return NextResponse.json(
           {
             error:
-              "Email service is not configured yet. Please add RESEND_API_KEY in Netlify Environment Variables.",
+              "Email service is not configured yet. Please add RESEND_API_KEY in Environment Variables.",
           },
           { status: 500 }
         );
@@ -57,7 +65,7 @@ export async function POST(request: NextRequest) {
 
       await saveJSONToStorage<OtpRecord>("admin-otp", OTP_PATH, {
         otp: generatedOtp,
-        email: normalizedEmail,
+        email: adminEmail,
         expiresAt,
       });
 
@@ -71,7 +79,7 @@ export async function POST(request: NextRequest) {
         },
         body: JSON.stringify({
           from: fromEmail,
-          to: [normalizedEmail],
+          to: [adminEmail],
           subject: "PROPVISTA Admin - Password Reset OTP",
           html: `
             <div style="font-family: Arial, sans-serif; max-width: 480px; margin: 0 auto; padding: 24px; border: 1px solid #e5e7eb; border-radius: 12px;">
@@ -104,20 +112,21 @@ export async function POST(request: NextRequest) {
 
       return NextResponse.json({
         success: true,
-        message: "A 6-digit OTP has been sent to your email.",
+        maskedEmail: maskEmail(adminEmail),
+        message: `A 6-digit OTP has been sent to ${maskEmail(adminEmail)}.`,
       });
     }
 
     if (action === "verify-otp") {
-      if (!email || !otp) {
+      if (!otp) {
         return NextResponse.json(
-          { error: "Email and OTP are required." },
+          { error: "OTP is required." },
           { status: 400 }
         );
       }
 
       const stored = await getJSONFromStorage<OtpRecord>("admin-otp", OTP_PATH, {});
-      if (!stored.otp || !stored.email || !stored.expiresAt) {
+      if (!stored.otp || !stored.expiresAt) {
         return NextResponse.json(
           { error: "No active OTP found. Please request a new one." },
           { status: 400 }
@@ -131,10 +140,7 @@ export async function POST(request: NextRequest) {
         );
       }
 
-      if (
-        stored.email.toLowerCase() !== email.trim().toLowerCase() ||
-        stored.otp !== otp.trim()
-      ) {
+      if (stored.otp !== otp.trim()) {
         return NextResponse.json(
           { error: "Invalid OTP. Please check your email and try again." },
           { status: 400 }
@@ -145,9 +151,9 @@ export async function POST(request: NextRequest) {
     }
 
     if (action === "reset-password") {
-      if (!email || !otp || !newPassword) {
+      if (!otp || !newPassword) {
         return NextResponse.json(
-          { error: "Email, OTP, and new password are required." },
+          { error: "OTP and new password are required." },
           { status: 400 }
         );
       }
@@ -162,10 +168,8 @@ export async function POST(request: NextRequest) {
       const stored = await getJSONFromStorage<OtpRecord>("admin-otp", OTP_PATH, {});
       if (
         !stored.otp ||
-        !stored.email ||
         !stored.expiresAt ||
         Date.now() > stored.expiresAt ||
-        stored.email.toLowerCase() !== email.trim().toLowerCase() ||
         stored.otp !== otp.trim()
       ) {
         return NextResponse.json(

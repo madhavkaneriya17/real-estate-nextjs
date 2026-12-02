@@ -29,32 +29,32 @@
     {
       "id": "coastal-haven",
       "path": "/coastal-haven",
-      "title": "Coastal Haven",
-      "desc": "Coastal, Marina & Seafront properties",
+      "title": "Saurashtra",
+      "desc": "Coastal villas, private pool retreats & Gir-side sanctuaries across Saurashtra",
       "symbol": "/assets/small_logo.png",
       "cover": "/assets/bythesea-card-cover.avif"
     },
     {
       "id": "serene-greens",
       "path": "/serene-greens",
-      "title": "Serene Greens",
-      "desc": "Gulf Resorts, parks & Forest Oasis",
+      "title": "South Gujarat",
+      "desc": "Lush farmhouses, Saputara hill stays & riverside estates in South Gujarat",
       "symbol": "/assets/small_logo.png",
       "cover": "/assets/evergreen-card-cover.avif"
     },
     {
       "id": "urban-luxe",
       "path": "/urban-luxe",
-      "title": "Urban Luxe",
-      "desc": "City center & Old city vibes and lifestyle",
+      "title": "Central Gujarat",
+      "desc": "Luxury penthouses, modern villas & heritage stays in Ahmedabad & Vadodara",
       "symbol": "/assets/small_logo.png",
       "cover": "/assets/urban-living-card-cover.avif"
     },
     {
       "id": "limited-edition",
       "path": "/limited-edition",
-      "title": "Limited Edition",
-      "desc": "One of a kind & Unique concept Properties",
+      "title": "North Gujarat & Kutch",
+      "desc": "White Rann desert resorts, royal heritage villas & exclusive retreats",
       "symbol": "/assets/small_logo.png",
       "cover": "/assets/rare-gems-card-cover.avif"
     }

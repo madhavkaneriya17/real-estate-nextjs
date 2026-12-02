@@ -1,17 +1,19 @@
 {
   "coastal-haven": {
     "slug": "coastal-haven",
-    "name": "Coastal Haven",
+    "name": "Saurashtra",
     "theme": {
       "bg": "#1F2B5E",
       "text": "#FFFFFF"
     },
     "hero": {
       "marquee": [
-        "coastal Haven",
-        "Waterfront Residences",
-        "Coastal Haven",
-        "Private Marina Living"
+        "Saurashtra",
+        "Saurashtra",
+        "Saurashtra",
+        "Saurashtra",
+        "Saurashtra",
+        "Saurashtra"
       ],
       "visual": "/assets/bythesea-card-cover.avif",
       "visualAlt": "Coastal Haven Luxury Waterfront Residences",
@@ -78,38 +80,43 @@
     "whyInvestItems": [
       {
         "imageSrc": "/assets/selection/bythesea/coastal-luxury-pool-view.avif",
-        "imageAlt": "Frontline Scarcity waterfront villa pool overlooking the bay",
-        "title": "Frontline Scarcity",
-        "text": "Frontline coastal land is naturally strictly finite. With global demand at an all-time peak, prime beachfront assets command unprecedented resilience and uninterrupted long-term capital preservation.",
-        "reverse": false
+        "imageAlt": "Private Swimming Pool",
+        "title": "Private Swimming Pool",
+        "text": "Handpicked coastal villas and private pool retreats across Diu, Somnath, and Dwarka for relaxing family getaways.",
+        "reverse": false,
+        "href": "/explore/coastal-haven/swimming-pool"
       },
       {
         "imageSrc": "/assets/women-montenegro.avif",
-        "imageAlt": "Proven Price Premiums for luxury coastal residences",
-        "title": "Unmatched Premiums",
-        "text": "Global luxury indices show waterfront homes consistently command price premiums of 40% to 76% over comparable inland properties, dramatically outperforming standard market cycles.",
-        "reverse": true
+        "imageAlt": "Garden & Lawn Farmhouse",
+        "title": "Garden & Lawn Farmhouse",
+        "text": "Expansive green farmhouses near Gir & Rajkot with private lawns, outdoor dining, and weekend event spaces.",
+        "reverse": true,
+        "href": "/explore/coastal-haven/farmhouse"
       },
       {
         "imageSrc": "/assets/selection/bythesea/luxury-hotel-resort.avif",
-        "imageAlt": "Lucrative year-round rental yields in coastal destination",
-        "title": "Lucrative Yields",
-        "text": "Prime coastal destinations attract year-round international tourism and high-net-worth seasonal tenants, delivering double-digit net rental yields and premium occupancy rates.",
-        "reverse": false
+        "imageAlt": "Sea-View Coastal Stay",
+        "title": "Sea-View Coastal Stay",
+        "text": "Wake up to panoramic Arabian Sea views in curated beachfront residences with direct shore access.",
+        "reverse": false,
+        "href": "/explore/coastal-haven/sea-view"
       },
       {
         "imageSrc": "/assets/selection/bythesea/mediterranean-yachts-cove.avif",
-        "imageAlt": "Exclusive marina and yachting lifestyle",
-        "title": "Marina Prestige",
-        "text": "Direct access to superyacht berths, private beach clubs, and waterfront promenades creates an irreplaceable lifestyle that continuously attracts the world's most affluent investors.",
-        "reverse": true
+        "imageAlt": "Luxury City Villa",
+        "title": "Luxury City Villa",
+        "text": "Modern gated-community villas in Rajkot and Jamnagar with premium interiors and full-time concierge.",
+        "reverse": true,
+        "href": "/explore/coastal-haven/city-villa"
       },
       {
         "imageSrc": "/assets/selection/bythesea/luxury-coastal-villa-view.avif",
-        "imageAlt": "Enduring liquidity and frontline sea view villa",
-        "title": "Enduring Liquidity",
-        "text": "Prime seaside properties consistently trade with the highest liquidity in luxury real estate, ensuring a seamless, high-confidence exit strategy for discerning investors.",
-        "reverse": false
+        "imageAlt": "Heritage & Boutique Stay",
+        "title": "Heritage & Boutique Stay",
+        "text": "Royal Kathiawadi heritage havelis and boutique retreats blending timeless architecture with modern comfort.",
+        "reverse": false,
+        "href": "/explore/coastal-haven/heritage"
       }
     ],
     "secondMarquee": [
@@ -127,17 +134,19 @@
   },
   "serene-greens": {
     "slug": "serene-greens",
-    "name": "Serene Greens",
+    "name": "South Gujarat",
     "theme": {
       "bg": "#12251D",
       "text": "#FFFFFF"
     },
     "hero": {
       "marquee": [
-        "Serene Greens",
-        "Golf & Nature Retreats",
-        "Serene Greens",
-        "Masterplanned Wellness"
+        "South Gujarat",
+        "South Gujarat",
+        "South Gujarat",
+        "South Gujarat",
+        "South Gujarat",
+        "South Gujarat"
       ],
       "visual": "/assets/selection/evergreen/evergreen-big-image.avif",
       "visualAlt": "Serene Greens Golf Resort and Forest Oasis",
@@ -216,38 +225,43 @@
     "whyInvestItems": [
       {
         "imageSrc": "/assets/serene-greens(3).avif",
-        "imageAlt": "Luxury wellness resort living and pristine landscape",
-        "title": "15% CAGR",
-        "text": "Wellness and golf real estate commands price premiums of 10–25% with higher long-term occupancy rates, making it one of the fastest-growing property sectors worldwide.",
-        "reverse": false
+        "imageAlt": "Private Swimming Pool",
+        "title": "Private Swimming Pool",
+        "text": "Exclusive pool villas and weekend resorts in Surat, Valsad, and Daman designed for private group stays.",
+        "reverse": false,
+        "href": "/explore/serene-greens/swimming-pool"
       },
       {
         "imageSrc": "/assets/serene-greens(4).avif",
-        "imageAlt": "Master-planned evergreen community and lush greenery",
-        "title": "Masterplan Evergreen",
-        "text": "Homes in master-planned green communities achieve price premiums of 5–20% compared to comparable urban developments, attracting high-net-worth investors.",
-        "reverse": true
+        "imageAlt": "Garden & Lawn Farmhouse",
+        "title": "Garden & Lawn Farmhouse",
+        "text": "Lush mango-orchard farmhouses and open-air lawns ideal for family gatherings and serene weekend escapes.",
+        "reverse": true,
+        "href": "/explore/serene-greens/farmhouse"
       },
       {
         "imageSrc": "/assets/serene-greens(5).avif",
-        "imageAlt": "Championship golf course with panoramic views",
-        "title": "Golf & Nature Premium",
-        "text": "Properties positioned along championship golf courses and protected nature reserves command enduring scarcity and up to 19% higher capital appreciation.",
-        "reverse": false
+        "imageAlt": "Hill & Nature Retreat",
+        "title": "Hill & Nature Retreat",
+        "text": "Misty hilltop cottages and forest-edge sanctuaries in Saputara and Dang with breathtaking valley views.",
+        "reverse": false,
+        "href": "/explore/serene-greens/sea-view"
       },
       {
         "imageSrc": "/assets/selection/evergreen/evergreen-stats-4_converted.avif",
-        "imageAlt": "Family lifestyle in expansive green environments",
-        "title": "Lifestyle Driven",
-        "text": "Over 67% of golf and nature resort buyers are seeking wellness and open space, proving that holistic lifestyle is the strongest long-term demand driver.",
-        "reverse": true
+        "imageAlt": "Luxury City Villa",
+        "title": "Luxury City Villa",
+        "text": "Spacious designer bungalows and penthouses in Surat and Navsari with high-end amenities.",
+        "reverse": true,
+        "href": "/explore/serene-greens/city-villa"
       },
       {
         "imageSrc": "/assets/selection/evergreen/square-evergreen.avif",
-        "imageAlt": "Wellbeing and resilient sanctuary living",
-        "title": "Resilient Demand",
-        "text": "Sanctuary and wellness-focused developments consistently demonstrate superior capital preservation and market stability across global financial cycles.",
-        "reverse": false
+        "imageAlt": "Heritage & Boutique Stay",
+        "title": "Heritage & Boutique Stay",
+        "text": "Artisanal riverside estates and boutique eco-stays offering calm, privacy, and curated hospitality.",
+        "reverse": false,
+        "href": "/explore/serene-greens/heritage"
       }
     ],
     "secondMarquee": [
@@ -265,17 +279,19 @@
   },
   "urban-luxe": {
     "slug": "urban-luxe",
-    "name": "Urban Luxe",
+    "name": "Central Gujarat",
     "theme": {
       "bg": "#2A2521",
       "text": "#FFFFFF"
     },
     "hero": {
       "marquee": [
-        "Urban Luxe",
-        "Metropolitan Residences",
-        "Urban Luxe",
-        "City Living"
+        "Central Gujarat",
+        "Central Gujarat",
+        "Central Gujarat",
+        "Central Gujarat",
+        "Central Gujarat",
+        "Central Gujarat"
       ],
       "visual": "/assets/urban-living-card-cover.avif",
       "visualAlt": "Urban Luxe Metropolitan Luxury Living",
@@ -337,11 +353,44 @@
     },
     "whyInvestItems": [
       {
-        "imageSrc": "/assets/selection/urbanliving/square-urban-living.avif",
-        "imageAlt": "Urban lifestyle and metropolitan heartbeat",
-        "title": "Prime Density",
-        "text": "Metropolitan center residences benefit from constant high rental yield, executive demand, and proximity to international institutions.",
-        "reverse": false
+        "imageSrc": "/assets/selection/urbanliving/urban-living-stats-1_converted.avif",
+        "imageAlt": "Private Swimming Pool",
+        "title": "Private Swimming Pool",
+        "text": "Designer pool villas on SG Highway, Sindhu Bhavan, and Vadodara outskirts for luxury staycations.",
+        "reverse": false,
+        "href": "/explore/urban-luxe/swimming-pool"
+      },
+      {
+        "imageSrc": "/assets/selection/urbanliving/urban-living-stats-2_converted.avif",
+        "imageAlt": "Garden & Lawn Farmhouse",
+        "title": "Garden & Lawn Farmhouse",
+        "text": "Expansive weekend farmhouses around Ahmedabad and Anand with landscaped gardens and indoor games.",
+        "reverse": true,
+        "href": "/explore/urban-luxe/farmhouse"
+      },
+      {
+        "imageSrc": "/assets/selection/urbanliving/urban-living-stats-3_converted.avif",
+        "imageAlt": "Riverfront & Lake Stay",
+        "title": "Riverfront & Lake Stay",
+        "text": "Scenic waterfront residences and serene lake-view retreats offering peaceful escapes near the city.",
+        "reverse": false,
+        "href": "/explore/urban-luxe/sea-view"
+      },
+      {
+        "imageSrc": "/assets/selection/urbanliving/urban-living-third-intro_converted.avif",
+        "imageAlt": "Luxury City Villa",
+        "title": "Luxury City Villa",
+        "text": "Ultra-modern penthouses and sky residences in prime Ahmedabad & Vadodara neighborhoods.",
+        "reverse": true,
+        "href": "/explore/urban-luxe/city-villa"
+      },
+      {
+        "imageSrc": "/assets/selection/bythesea/coastal-luxury-pool-view.avif",
+        "imageAlt": "Heritage & Boutique Stay",
+        "title": "Heritage & Boutique Stay",
+        "text": "Restored pol-inspired luxury homes and boutique heritage villas with authentic Gujarati charm.",
+        "reverse": false,
+        "href": "/explore/urban-luxe/heritage"
       }
     ],
     "secondMarquee": [
@@ -359,17 +408,17 @@
   },
   "limited-edition": {
     "slug": "limited-edition",
-    "name": "Limited Edition",
+    "name": "North Gujarat & Kutch",
     "theme": {
       "bg": "#1C181D",
       "text": "#FFFFFF"
     },
     "hero": {
       "marquee": [
-        "Limited Edition",
-        "Rare Gems",
-        "Limited Edition",
-        "Iconic Landmarks"
+        "North Gujarat & Kutch",
+        "North Gujarat & Kutch",
+        "North Gujarat & Kutch",
+        "North Gujarat & Kutch"
       ],
       "visual": "/assets/selection/raregems/limited-edition-hero-cover-4k.jpg",
       "visualAlt": "Limited Edition Iconic Landmark Architecture",
@@ -432,38 +481,43 @@
     "whyInvestItems": [
       {
         "imageSrc": "/assets/rare-gems-card-cover.avif",
-        "imageAlt": "Iconic architectural trophy estate",
-        "title": "Collectible Asset",
-        "text": "Unique concept properties command exponential valuation premiums as timeless trophies in a global wealth portfolio.",
-        "reverse": false
+        "imageAlt": "Private Swimming Pool",
+        "title": "Private Swimming Pool",
+        "text": "Private plunge-pool desert villas and oasis retreats near Bhuj and Mandvi.",
+        "reverse": false,
+        "href": "/explore/limited-edition/swimming-pool"
       },
       {
         "imageSrc": "/assets/selection/raregems/limited-edition-brand-4k.jpg",
-        "imageAlt": "Branded residences commanding global price premiums",
-        "title": "Brand Premium",
-        "text": "Branded residences command average price premiums of 25% to 35% over comparable non-branded luxury properties, setting a benchmark for global prestige and sustained capital growth.",
-        "reverse": true
+        "imageAlt": "Garden & Lawn Farmhouse",
+        "title": "Garden & Lawn Farmhouse",
+        "text": "Peaceful countryside farmhouses and courtyard estates in Mehsana, Palanpur, and Gandhinagar.",
+        "reverse": true,
+        "href": "/explore/limited-edition/farmhouse"
       },
       {
         "imageSrc": "/assets/selection/raregems/rare-gem-stats-2_converted.avif",
-        "imageAlt": "Elevated lifestyle with bespoke services and haute craftsmanship",
-        "title": "Elevated Lifestyle",
-        "text": "Every nuance, from private concierge and bespoke residential management to five-star hospitality services, is crafted to deliver an unprecedented luxury living standard.",
-        "reverse": false
+        "imageAlt": "Desert & Coastal Stay",
+        "title": "Desert & Coastal Stay",
+        "text": "Luxury tented suites and coastal villas near the White Rann of Kutch and Mandvi Beach.",
+        "reverse": false,
+        "href": "/explore/limited-edition/sea-view"
       },
       {
         "imageSrc": "/assets/selection/raregems/limited-edition-skyline-4k.jpg",
-        "imageAlt": "Iconic architectural landmark shaping city skyline",
-        "title": "Iconic Architecture",
-        "text": "World-renowned master architects create sculptural landmark towers that become international destinations, ensuring generational wealth and global prestige.",
-        "reverse": true
+        "imageAlt": "Luxury City Villa",
+        "title": "Luxury City Villa",
+        "text": "Contemporary private villas with modern amenities and dedicated hospitality services.",
+        "reverse": true,
+        "href": "/explore/limited-edition/city-villa"
       },
       {
         "imageSrc": "/assets/selection/raregems/limited-edition-lifestyle-4k.jpg",
-        "imageAlt": "Unmatched trophy asset exclusivity",
-        "title": "Trophy Scarcity",
-        "text": "Strictly limited in supply, one-of-a-kind concept residences represent the pinnacle of collectable real estate, attracting the world's most discerning ultra-high-net-worth buyers.",
-        "reverse": false
+        "imageAlt": "Heritage & Boutique Stay",
+        "title": "Heritage & Boutique Stay",
+        "text": "Royal Kutchi darbargadhs and heritage palaces offering an unforgettable regal stay.",
+        "reverse": false,
+        "href": "/explore/limited-edition/heritage"
       }
     ],
     "secondMarquee": [

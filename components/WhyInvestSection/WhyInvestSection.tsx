@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useRef } from "react";
+import Link from "next/link";
 import "./WhyInvestSection.css";
 import { initWhyInvestParallax } from "./why-invest-parallax";
 
@@ -11,6 +12,7 @@ export interface WhyInvestItem {
   title: React.ReactNode;
   text: React.ReactNode;
   reverse?: boolean;
+  href?: string;
 }
 
 export interface WhyInvestQuote {
@@ -293,30 +295,90 @@ export default function WhyInvestSection({
                   {item.index && <p className="about-page__pillar-index">{item.index}</p>}
                   <h3 className="why-invest-content-title">{item.title}</h3>
                   <p className="why-invest-content-text">{item.text}</p>
+                  {item.href && (
+                    <Link
+                      href={item.href}
+                      style={{
+                        display: "inline-flex",
+                        alignItems: "center",
+                        gap: "8px",
+                        marginTop: "20px",
+                        fontSize: "14px",
+                        fontWeight: 500,
+                        color: "var(--category-color, var(--about-bg, #2D1C2D))",
+                        textDecoration: "underline",
+                        textUnderlineOffset: "4px",
+                        width: "fit-content",
+                      }}
+                    >
+                      Explore Options →
+                    </Link>
+                  )}
                 </div>
                 <figure className="why-invest-image">
-                  <img
-                    src={item.imageSrc}
-                    alt={item.imageAlt || ""}
-                    loading="lazy"
-                    decoding="async"
-                  />
+                  {item.href ? (
+                    <Link href={item.href} style={{ display: "block", width: "100%", height: "100%" }}>
+                      <img
+                        src={item.imageSrc}
+                        alt={item.imageAlt || ""}
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </Link>
+                  ) : (
+                    <img
+                      src={item.imageSrc}
+                      alt={item.imageAlt || ""}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  )}
                 </figure>
               </>
             ) : (
               <>
                 <figure className="why-invest-image">
-                  <img
-                    src={item.imageSrc}
-                    alt={item.imageAlt || ""}
-                    loading="lazy"
-                    decoding="async"
-                  />
+                  {item.href ? (
+                    <Link href={item.href} style={{ display: "block", width: "100%", height: "100%" }}>
+                      <img
+                        src={item.imageSrc}
+                        alt={item.imageAlt || ""}
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </Link>
+                  ) : (
+                    <img
+                      src={item.imageSrc}
+                      alt={item.imageAlt || ""}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  )}
                 </figure>
                 <div className="why-invest-content">
                   {item.index && <p className="about-page__pillar-index">{item.index}</p>}
                   <h3 className="why-invest-content-title">{item.title}</h3>
                   <p className="why-invest-content-text">{item.text}</p>
+                  {item.href && (
+                    <Link
+                      href={item.href}
+                      style={{
+                        display: "inline-flex",
+                        alignItems: "center",
+                        gap: "8px",
+                        marginTop: "20px",
+                        fontSize: "14px",
+                        fontWeight: 500,
+                        color: "var(--category-color, var(--about-bg, #2D1C2D))",
+                        textDecoration: "underline",
+                        textUnderlineOffset: "4px",
+                        width: "fit-content",
+                      }}
+                    >
+                      Explore Options →
+                    </Link>
+                  )}
                 </div>
               </>
             )}

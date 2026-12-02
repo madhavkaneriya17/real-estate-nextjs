@@ -465,6 +465,7 @@ export default function SereneGreensPage() {
                     title: item.title,
                     text: item.text,
                     reverse: item.reverse,
+                    href: (item as { href?: string }).href,
                   }))
                 : WHY_INVEST_ITEMS
             }

@@ -7,7 +7,7 @@ import "./urban-luxe.css";
 import CategoryGallery, {
   URBAN_LUXE_GALLERY_SLIDES,
 } from "@/components/CategoryGallery";
-import WhyInvestSection from "@/components/WhyInvestSection";
+import WhyInvestSection, { WhyInvestItem } from "@/components/WhyInvestSection";
 import NavigationMenu from "@/components/NavigationMenu";
 import { useCategoryContent, useSiteContent } from "@/lib/use-site-content";
 import {
@@ -17,6 +17,74 @@ import {
   initNextCategoryScrollRedirect,
 } from "./urban-luxe-scripts";
 import { useInteractions } from "@/lib/interactions";
+
+const URBAN_LUXE_WHY_INVEST_ITEMS: WhyInvestItem[] = [
+  {
+    imageSrc: "/assets/selection/urbanliving/urban-living-stats-1_converted.avif",
+    imageAlt: "Historic city street at dusk with outdoor cafe seating",
+    title: (
+      <>
+        Prime
+        <br />
+        Density
+      </>
+    ),
+    text: "Metropolitan center residences benefit from constant high rental yield, executive demand, and proximity to international institutions.",
+    reverse: false,
+  },
+  {
+    imageSrc: "/assets/selection/urbanliving/urban-living-stats-2_converted.avif",
+    imageAlt: "Woman standing between classical stone columns in an urban setting",
+    title: (
+      <>
+        Walkable
+        <br />
+        Premiums
+      </>
+    ),
+    text: "Walkable city-center locations consistently achieve property value premiums of up to 10%–25% compared to less connected districts.",
+    reverse: true,
+  },
+  {
+    imageSrc: "/assets/selection/urbanliving/urban-living-stats-3_converted.avif",
+    imageAlt: "Couple dining at a candlelit outdoor table at night",
+    title: (
+      <>
+        Year-Round
+        <br />
+        Demand
+      </>
+    ),
+    text: "Proximity to fine dining, cultural landmarks, and business hubs ensures strong occupancy and liquidity across all seasons.",
+    reverse: false,
+  },
+  {
+    imageSrc: "/assets/selection/urbanliving/urban-living-third-intro_converted.avif",
+    imageAlt: "Modern architectural facade in vibrant city district",
+    title: (
+      <>
+        Cultural
+        <br />
+        Hub
+      </>
+    ),
+    text: "Iconic urban neighborhoods attract global residents, diplomats, and investors seeking prestige and effortless connectivity.",
+    reverse: true,
+  },
+  {
+    imageSrc: "/assets/selection/urbanliving/square-urban-living.avif",
+    imageAlt: "Luxury urban residence interior with panoramic city view",
+    title: (
+      <>
+        Capital
+        <br />
+        Resilience
+      </>
+    ),
+    text: "Limited land supply in prime downtown corridors protects long-term asset value and drives steady capital appreciation.",
+    reverse: false,
+  },
+];
 
 export default function UrbanLuxePage() {
   const router = useRouter();
@@ -381,15 +449,16 @@ export default function UrbanLuxePage() {
           {/* === Why Invest Section START === */}
           <WhyInvestSection
             items={
-              category?.whyInvestItems?.length
+              category?.whyInvestItems && category.whyInvestItems.length >= URBAN_LUXE_WHY_INVEST_ITEMS.length
                 ? category.whyInvestItems.map((item) => ({
                     imageSrc: item.imageSrc,
                     imageAlt: item.imageAlt || item.title,
                     title: item.title,
                     text: item.text,
                     reverse: item.reverse,
+                    href: (item as { href?: string }).href,
                   }))
-                : undefined
+                : URBAN_LUXE_WHY_INVEST_ITEMS
             }
             quote={
               category?.whyInvestQuote?.text

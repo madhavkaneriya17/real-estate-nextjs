@@ -203,6 +203,18 @@ export default function NavigationMenu({
             </div>
             <div className="nav-menu-link-item">
               <Link
+                href="/gujarat-map"
+                className="nav-menu-link"
+                onClick={handleClose}
+              >
+                <span className="nav-menu-link__inner">
+                  <span className="nav-menu-link__text">Gujarat Map</span>
+                  <span className="nav-menu-link__text" aria-hidden="true">Gujarat Map</span>
+                </span>
+              </Link>
+            </div>
+            <div className="nav-menu-link-item">
+              <Link
                 href="/about"
                 className="nav-menu-link"
                 onClick={handleClose}

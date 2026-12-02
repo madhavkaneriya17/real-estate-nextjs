@@ -186,7 +186,7 @@
 
 .about-marquee-item {
   font-family: var(--sans-font, sans-serif);
-  font-size: clamp(80px, 16vw, 240px);
+  font-size: clamp(96px, 20vw, 300px);
   font-weight: 600;
   line-height: 1;
   letter-spacing: -0.02em;

@@ -63,14 +63,7 @@ const DIGITS = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9];
 
 export default function SitePreloader() {
   const pathname = usePathname();
-  const [isVisible, setIsVisible] = useState(() => {
-    if (typeof window !== "undefined") {
-      if (pathname !== "/") return false;
-      if (sessionStorage.getItem("site_preloaded") === "true") return false;
-      if (/HeadlessChrome|Lighthouse|PageSpeed/i.test(navigator.userAgent)) return false;
-    }
-    return true;
-  });
+  const [isVisible, setIsVisible] = useState(() => pathname === "/");
 
   const containerRef = useRef<HTMLDivElement>(null);
   const blueBgRef = useRef<HTMLDivElement>(null);
@@ -82,13 +75,18 @@ export default function SitePreloader() {
   const onesDigitRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (pathname !== "/" || !isVisible) {
+    const shouldSkip =
+      pathname !== "/" ||
+      !isVisible ||
+      sessionStorage.getItem("site_preloaded") === "true" ||
+      /HeadlessChrome|Lighthouse|PageSpeed/i.test(navigator.userAgent);
+
+    if (shouldSkip) {
+      if (isVisible) setIsVisible(false);
       document.body.classList.remove("site-preloading");
       document.body.style.removeProperty("overflow");
-      if (typeof window !== "undefined") {
-        window.dispatchEvent(new CustomEvent("site-preloader-exit"));
-        window.dispatchEvent(new CustomEvent("site-preloader-complete"));
-      }
+      window.dispatchEvent(new CustomEvent("site-preloader-exit"));
+      window.dispatchEvent(new CustomEvent("site-preloader-complete"));
       return;
     }
 
