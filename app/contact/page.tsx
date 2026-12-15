@@ -331,7 +331,7 @@ export default function ContactPage() {
                     setSubmitError(null);
                   }}
                 >
-                  Investors
+                  Guest &amp; Stay Inquiry
                 </button>
                 <button
                   type="button"
@@ -376,12 +376,10 @@ export default function ContactPage() {
                 ) : (
                   <>
                     {/* FORM 1: INVESTORS */}
+                    {activeTab === "investors" && (
                     <form
                       id="contact-form-investors"
-                      className={`contact-page-form ${
-                        activeTab === "investors" ? "is-active" : ""
-                      }`}
-                      hidden={activeTab !== "investors"}
+                      className="contact-page-form is-active"
                       onSubmit={handleInvestorSubmit}
                       noValidate
                     >
@@ -507,12 +505,12 @@ export default function ContactPage() {
                             }
                           >
                             <option value="" disabled>
-                              Investment budget*
+                              Stay budget*
                             </option>
-                            <option value="Up to €200K">Up to €200K</option>
-                            <option value="€200K – €500K">€200K – €500K</option>
-                            <option value="€500K – €1M">€500K – €1M</option>
-                            <option value="€1M+">€1M+</option>
+                            <option value="Up to ₹15,000 / night">Up to ₹15,000 / night</option>
+                            <option value="₹15,000 – ₹30,000 / night">₹15,000 – ₹30,000 / night</option>
+                            <option value="₹30,000 – ₹60,000 / night">₹30,000 – ₹60,000 / night</option>
+                            <option value="₹60,000+ / night">₹60,000+ / night</option>
                           </select>
                         </div>
 
@@ -532,12 +530,13 @@ export default function ContactPage() {
                             }
                           >
                             <option value="" disabled>
-                              Purchase goal
+                              Stay purpose
                             </option>
-                            <option value="Investment">Investment</option>
-                            <option value="Primary Residence">Primary Residence</option>
-                            <option value="Holiday Home">Holiday Home</option>
-                            <option value="Other">Other</option>
+                            <option value="Family Vacation">Family Vacation</option>
+                            <option value="Weekend Getaway">Weekend Getaway</option>
+                            <option value="Destination Wedding / Event">Destination Wedding / Event</option>
+                            <option value="Corporate Retreat">Corporate Retreat</option>
+                            <option value="Long-Term Stay">Long-Term Stay</option>
                           </select>
                         </div>
                       </div>
@@ -559,12 +558,12 @@ export default function ContactPage() {
                             }
                           >
                             <option value="" disabled>
-                              Preferred destination
+                              Preferred Gujarat region
                             </option>
-                            <option value="Cyprus">Cyprus</option>
-                            <option value="Montenegro">Montenegro</option>
-                            <option value="Georgia">Georgia</option>
-                            <option value="Other">Other</option>
+                            <option value="Saurashtra (Diu, Somnath, Gir, Dwarka)">Saurashtra (Diu, Somnath, Gir, Dwarka)</option>
+                            <option value="South Gujarat (Saputara, Surat, Dang)">South Gujarat (Saputara, Surat, Dang)</option>
+                            <option value="Central Gujarat (Ahmedabad, Vadodara)">Central Gujarat (Ahmedabad, Vadodara)</option>
+                            <option value="North Gujarat & Kutch (White Rann, Mandvi)">North Gujarat &amp; Kutch (White Rann, Mandvi)</option>
                           </select>
                         </div>
 
@@ -584,10 +583,12 @@ export default function ContactPage() {
                             }
                           >
                             <option value="" disabled>
-                              Purchase timeline
+                              When are you planning?
                             </option>
-                            <option value="Immediately">Immediately</option>
-                            <option value="Within 3 Months">Within 3 Months</option>
+                            <option value="This Weekend">This Weekend</option>
+                            <option value="Within 2 Weeks">Within 2 Weeks</option>
+                            <option value="Next Month">Next Month</option>
+                            <option value="Flexible Dates">Flexible Dates</option>
                           </select>
                         </div>
                       </div>
@@ -629,7 +630,7 @@ export default function ContactPage() {
                               Privacy Policy &amp; Terms Of Use
                             </span>{" "}
                             and to receive information and occasional updates from
-                            Realevate.
+                            PROPVISTA.
                           </span>
                         </label>
                       </div>
@@ -642,14 +643,13 @@ export default function ContactPage() {
                         </button>
                       </div>
                     </form>
+                    )}
 
                     {/* FORM 2: PARTNERSHIP */}
+                    {activeTab === "developers" && (
                     <form
                       id="contact-form-developers"
-                      className={`contact-page-form ${
-                        activeTab === "developers" ? "is-active" : ""
-                      }`}
-                      hidden={activeTab !== "developers"}
+                      className="contact-page-form is-active"
                       onSubmit={handlePartnerSubmit}
                       noValidate
                     >
@@ -769,7 +769,7 @@ export default function ContactPage() {
                             type="text"
                             id="contact-dev-company"
                             name="company"
-                            placeholder="Company Name*"
+                            placeholder="Property / Company Name*"
                             required
                             autoComplete="organization"
                             value={partnerData.company}
@@ -800,12 +800,10 @@ export default function ContactPage() {
                             <option value="" disabled>
                               Partnership Type*
                             </option>
-                            <option value="Development Company">Development Company</option>
-                            <option value="Independent Developer">
-                              Independent Developer
-                            </option>
-                            <option value="Real Estate Agency">Real Estate Agency</option>
-                            <option value="Freelance Agent">Freelance Agent</option>
+                            <option value="Villa / Farmhouse Owner">Villa / Farmhouse Owner</option>
+                            <option value="Heritage Palace / Boutique Resort">Heritage Palace / Boutique Resort</option>
+                            <option value="Hospitality & Catering Partner">Hospitality &amp; Catering Partner</option>
+                            <option value="Travel & Event Agency">Travel &amp; Event Agency</option>
                             <option value="Other">Other</option>
                           </select>
                         </div>
@@ -875,7 +873,7 @@ export default function ContactPage() {
                               Privacy Policy &amp; Terms Of Use
                             </span>{" "}
                             and to receive information and occasional updates from
-                            Realevate.
+                            PROPVISTA.
                           </span>
                         </label>
                       </div>
@@ -888,6 +886,7 @@ export default function ContactPage() {
                         </button>
                       </div>
                     </form>
+                    )}
                   </>
                 )}
               </div>

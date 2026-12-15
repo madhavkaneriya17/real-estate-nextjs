@@ -20,74 +20,74 @@ export interface CategoryGalleryProps {
 }
 
 export const DEFAULT_GALLERY_SLIDES: GallerySlide[] = [
-  { src: "/assets/BTS-1.avif", alt: "Luxury beachfront villa interior" },
-  { src: "/assets/BTS-2.avif", alt: "Family enjoying coastal balcony" },
-  { src: "/assets/BTS-3.avif", alt: "Relaxing on seafront beach lounger" },
-  { src: "/assets/BTS-4.avif", alt: "Scenic seaside architecture" },
-  { src: "/assets/BTS-5.avif", alt: "Sunlit ocean view terrace" },
-  { src: "/assets/BTS-6.avif", alt: "Private infinity pool overlooking bay" },
-  { src: "/assets/BTS-7.avif", alt: "Coastal marina promenade" },
-  { src: "/assets/BTS-8.avif", alt: "Modern waterfront living room" },
-  { src: "/assets/BTS-9.avif", alt: "Panoramic blue waters and coastline" },
-  { src: "/assets/BTS-10.avif", alt: "Sunset by coastal resort" },
-  { src: "/assets/BTS-11.avif", alt: "Luxury bedroom facing the sea" },
+  { src: "/assets/gujarat/saurashtra-diu-pool.jpg", alt: "Luxury beachfront villa interior" },
+  { src: "/assets/gujarat/saurashtra-somnath-resort.jpg", alt: "Family enjoying coastal balcony" },
+  { src: "/assets/gujarat/saurashtra-velavadar-lodge.jpg", alt: "Relaxing on seafront beach lounger" },
+  { src: "/assets/gujarat/saurashtra-bhav-vilas-palace.jpg", alt: "Scenic seaside architecture" },
+  { src: "/assets/gujarat/saurashtra-porbandar-palace.jpg", alt: "Sunlit ocean view terrace" },
+  { src: "/assets/gujarat/saurashtra-somnath-coast.jpg", alt: "Private infinity pool overlooking bay" },
+  { src: "/assets/gujarat/saurashtra-gir-forest.jpg", alt: "Coastal marina promenade" },
+  { src: "/assets/gujarat/saurashtra-diu-pool.jpg", alt: "Modern waterfront living room" },
+  { src: "/assets/gujarat/saurashtra-somnath-resort.jpg", alt: "Panoramic blue waters and coastline" },
+  { src: "/assets/gujarat/saurashtra-velavadar-lodge.jpg", alt: "Sunset by coastal resort" },
+  { src: "/assets/gujarat/saurashtra-bhav-vilas-palace.jpg", alt: "Luxury bedroom facing the sea" },
 ];
 
 export const SERENE_GREENS_GALLERY_SLIDES: GallerySlide[] = [
-  { src: "/assets/selection/evergreen/slider/ever-1_converted.avif", alt: "Resort villas and green landscapes" },
-  { src: "/assets/selection/evergreen/slider/ever-2_converted.avif", alt: "Modern architecture surrounded by forest" },
-  { src: "/assets/selection/evergreen/slider/ever-3_converted.avif", alt: "Golf resort fairways and clubhouse" },
-  { src: "/assets/selection/evergreen/slider/ever-4_converted.avif", alt: "Luxury terrace overlooking verdant hills" },
-  { src: "/assets/selection/evergreen/slider/ever-5_converted.avif", alt: "Serene infinity pool immersed in nature" },
-  { src: "/assets/selection/evergreen/slider/ever-6_converted.avif", alt: "Park promenade and garden pathways" },
-  { src: "/assets/selection/evergreen/slider/ever-7_converted.avif", alt: "Sunlit living room with forest vistas" },
-  { src: "/assets/selection/evergreen/slider/ever-8_converted.avif", alt: "Private retreat in secluded greenery" },
-  { src: "/assets/selection/evergreen/slider/ever-9_converted.avif", alt: "Championship golf course fairway" },
-  { src: "/assets/selection/evergreen/slider/ever-10_converted.avif", alt: "Contemporary hillside residence" },
-  { src: "/assets/selection/evergreen/slider/ever-11_converted.avif", alt: "Sunset glow across mountain ranges" },
-  { src: "/assets/selection/evergreen/slider/ever-12_converted.avif", alt: "Elegant outdoor lounge under tree canopy" },
-  { src: "/assets/selection/evergreen/slider/ever-13_converted.avif", alt: "Panoramic green valley views" },
-  { src: "/assets/selection/evergreen/slider/ever-14_converted.avif", alt: "Architectural villa among ancient pines" },
+  { src: "/assets/gujarat/south-saputara-resort.jpg", alt: "Resort villas and green landscapes" },
+  { src: "/assets/gujarat/south-saputara-hills-1.jpg", alt: "Modern architecture surrounded by forest" },
+  { src: "/assets/gujarat/south-saputara-hills-2.jpg", alt: "Golf resort fairways and clubhouse" },
+  { src: "/assets/gujarat/south-kevadia-unity.jpg", alt: "Luxury terrace overlooking verdant hills" },
+  { src: "/assets/gujarat/south-saputara-resort.jpg", alt: "Serene infinity pool immersed in nature" },
+  { src: "/assets/gujarat/south-saputara-hills-1.jpg", alt: "Park promenade and garden pathways" },
+  { src: "/assets/gujarat/south-saputara-hills-2.jpg", alt: "Sunlit living room with forest vistas" },
+  { src: "/assets/gujarat/south-kevadia-unity.jpg", alt: "Private retreat in secluded greenery" },
+  { src: "/assets/gujarat/south-saputara-resort.jpg", alt: "Championship golf course fairway" },
+  { src: "/assets/gujarat/south-saputara-hills-1.jpg", alt: "Contemporary hillside residence" },
+  { src: "/assets/gujarat/south-saputara-hills-2.jpg", alt: "Sunset glow across mountain ranges" },
+  { src: "/assets/gujarat/south-kevadia-unity.jpg", alt: "Elegant outdoor lounge under tree canopy" },
+  { src: "/assets/gujarat/south-saputara-resort.jpg", alt: "Panoramic green valley views" },
+  { src: "/assets/gujarat/south-saputara-hills-1.jpg", alt: "Architectural villa among ancient pines" },
 ];
 
 export const URBAN_LUXE_GALLERY_SLIDES: GallerySlide[] = [
-  { src: "/assets/selection/urbanliving/slider/urban-1_converted.avif", alt: "Modern urban high-rise residence" },
-  { src: "/assets/selection/urbanliving/slider/urban-2_converted.avif", alt: "City center luxury apartment interior" },
-  { src: "/assets/selection/urbanliving/slider/urban-3_converted.avif", alt: "Vibrant downtown promenade and cafes" },
-  { src: "/assets/selection/urbanliving/slider/urban-4_converted.avif", alt: "Elegant rooftop terrace with skyline views" },
-  { src: "/assets/selection/urbanliving/slider/urban-5_converted.avif", alt: "Contemporary living room in the city" },
-  { src: "/assets/selection/urbanliving/slider/urban-6_converted.avif", alt: "Architectural metropolitan development" },
-  { src: "/assets/selection/urbanliving/slider/urban-7_converted.avif", alt: "Historic stone architecture and cobblestone streets" },
-  { src: "/assets/selection/urbanliving/slider/urban-8_converted.avif", alt: "Sophisticated boutique residence" },
-  { src: "/assets/selection/urbanliving/slider/urban-9_converted.avif", alt: "City lights and evening urban ambiance" },
-  { src: "/assets/selection/urbanliving/slider/urban-10_converted.avif", alt: "Prime downtown lifestyle location" },
+  { src: "/assets/gujarat/central-cambay-resort-1.jpg", alt: "Modern urban high-rise residence" },
+  { src: "/assets/gujarat/central-cambay-resort-2.jpg", alt: "City center luxury apartment interior" },
+  { src: "/assets/gujarat/vadodara-laxmi-vilas-1.jpg", alt: "Vibrant downtown promenade and cafes" },
+  { src: "/assets/gujarat/vadodara-laxmi-vilas-2.jpg", alt: "Elegant rooftop terrace with skyline views" },
+  { src: "/assets/gujarat/central-ahmedabad-riverfront-1.jpg", alt: "Contemporary living room in the city" },
+  { src: "/assets/gujarat/central-ahmedabad-riverfront-2.jpg", alt: "Architectural metropolitan development" },
+  { src: "/assets/gujarat/central-cambay-resort-1.jpg", alt: "Historic stone architecture and cobblestone streets" },
+  { src: "/assets/gujarat/central-cambay-resort-2.jpg", alt: "Sophisticated boutique residence" },
+  { src: "/assets/gujarat/vadodara-laxmi-vilas-1.jpg", alt: "City lights and evening urban ambiance" },
+  { src: "/assets/gujarat/vadodara-laxmi-vilas-2.jpg", alt: "Prime downtown lifestyle location" },
 ];
 
 export const COASTAL_HAVEN_GALLERY_SLIDES: GallerySlide[] = [
-  { src: "/assets/BTS-1.avif", alt: "Luxury beachfront villa interior" },
-  { src: "/assets/BTS-2.avif", alt: "Family enjoying coastal balcony" },
-  { src: "/assets/BTS-3.avif", alt: "Relaxing on seafront beach lounger" },
-  { src: "/assets/BTS-4.avif", alt: "Scenic seaside architecture" },
-  { src: "/assets/BTS-5.avif", alt: "Sunlit ocean view terrace" },
-  { src: "/assets/BTS-6.avif", alt: "Private infinity pool overlooking bay" },
-  { src: "/assets/BTS-7.avif", alt: "Coastal marina promenade" },
-  { src: "/assets/BTS-8.avif", alt: "Modern waterfront living room" },
-  { src: "/assets/BTS-9.avif", alt: "Panoramic blue waters and coastline" },
-  { src: "/assets/BTS-10.avif", alt: "Sunset by coastal resort" },
-  { src: "/assets/BTS-11.avif", alt: "Luxury bedroom facing the sea" },
+  { src: "/assets/gujarat/saurashtra-diu-pool.jpg", alt: "Luxury beachfront villa interior" },
+  { src: "/assets/gujarat/saurashtra-somnath-resort.jpg", alt: "Family enjoying coastal balcony" },
+  { src: "/assets/gujarat/saurashtra-velavadar-lodge.jpg", alt: "Relaxing on seafront beach lounger" },
+  { src: "/assets/gujarat/saurashtra-bhav-vilas-palace.jpg", alt: "Scenic seaside architecture" },
+  { src: "/assets/gujarat/saurashtra-porbandar-palace.jpg", alt: "Sunlit ocean view terrace" },
+  { src: "/assets/gujarat/saurashtra-somnath-coast.jpg", alt: "Private infinity pool overlooking bay" },
+  { src: "/assets/gujarat/saurashtra-gir-forest.jpg", alt: "Coastal marina promenade" },
+  { src: "/assets/gujarat/saurashtra-diu-pool.jpg", alt: "Modern waterfront living room" },
+  { src: "/assets/gujarat/saurashtra-somnath-resort.jpg", alt: "Panoramic blue waters and coastline" },
+  { src: "/assets/gujarat/saurashtra-velavadar-lodge.jpg", alt: "Sunset by coastal resort" },
+  { src: "/assets/gujarat/saurashtra-bhav-vilas-palace.jpg", alt: "Luxury bedroom facing the sea" },
 ];
 
 export const LIMITED_EDITION_GALLERY_SLIDES: GallerySlide[] = [
-  { src: "/assets/selection/raregems/slider/rare-1_converted.avif", alt: "A unique-concept residence with distinctive architecture" },
-  { src: "/assets/selection/raregems/slider/rare-2_converted.avif", alt: "An exclusive one-of-a-kind property interior" },
-  { src: "/assets/selection/raregems/slider/rare-3_converted.avif", alt: "A design-led home set in a rare location" },
-  { src: "/assets/selection/raregems/slider/rare-4_converted.avif", alt: "A singular architectural statement residence" },
-  { src: "/assets/selection/raregems/slider/rare-5_converted.avif", alt: "Iconic branded residences with panoramic views" },
-  { src: "/assets/selection/raregems/slider/rare-6_converted.avif", alt: "Sculptural luxury development interior" },
-  { src: "/assets/selection/raregems/slider/rare-7_converted.avif", alt: "Landmark architectural silhouette at dusk" },
-  { src: "/assets/selection/raregems/slider/rare-8_converted.avif", alt: "Refined materials and bespoke craftsmanship" },
-  { src: "/assets/selection/raregems/slider/rare-9_converted.avif", alt: "Exclusive cantilever terrace and private lounge" },
-  { src: "/assets/selection/raregems/slider/rare-10_converted.avif", alt: "Trophy penthouse residence overlooking the horizon" },
+  { src: "/assets/gujarat/kutch-rann-resort.jpg", alt: "A unique-concept residence with distinctive architecture" },
+  { src: "/assets/gujarat/kutch-white-rann-tents.jpg", alt: "An exclusive one-of-a-kind property interior" },
+  { src: "/assets/gujarat/kutch-rann-utsav-1.jpg", alt: "A design-led home set in a rare location" },
+  { src: "/assets/gujarat/kutch-rann-utsav-2.jpg", alt: "A singular architectural statement residence" },
+  { src: "/assets/gujarat/kutch-vijay-vilas-palace.jpg", alt: "Iconic branded residences with panoramic views" },
+  { src: "/assets/gujarat/north-balaram-palace.jpg", alt: "Sculptural luxury development interior" },
+  { src: "/assets/gujarat/kutch-rann-resort.jpg", alt: "Landmark architectural silhouette at dusk" },
+  { src: "/assets/gujarat/kutch-white-rann-tents.jpg", alt: "Refined materials and bespoke craftsmanship" },
+  { src: "/assets/gujarat/kutch-rann-utsav-1.jpg", alt: "Exclusive cantilever terrace and private lounge" },
+  { src: "/assets/gujarat/kutch-rann-utsav-2.jpg", alt: "Trophy penthouse residence overlooking the horizon" },
 ];
 
 export default function CategoryGallery({
@@ -145,7 +145,7 @@ export default function CategoryGallery({
                 <img
                   src={slide.src}
                   alt={slide.alt || `Slide ${index + 1}`}
-                  loading="lazy"
+                  loading="eager"
                   decoding="async"
                 />
               </div>

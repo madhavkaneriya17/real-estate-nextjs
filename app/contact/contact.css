@@ -41,6 +41,7 @@
 .contact-site-nav {
   position: relative;
   z-index: 10;
+  pointer-events: none;
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
   column-gap: var(--contact-grid-gap);
@@ -93,6 +94,7 @@
   display: inline-block;
   line-height: 0;
   text-decoration: none;
+  pointer-events: auto;
 }
 
 .contact-site-nav__logo img {
@@ -130,7 +132,7 @@
 
 .contact-hero__grid {
   position: relative;
-  z-index: 2;
+  z-index: 20;
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
   column-gap: var(--contact-grid-gap);
@@ -353,6 +355,8 @@
 
 /* Tabs */
 .contact-form-tabs {
+  position: relative;
+  z-index: 15;
   display: flex;
   align-items: stretch;
   width: 100%;
@@ -367,6 +371,7 @@
   padding: 0.6em 0.4em 0.8em;
   border: none;
   background: transparent;
+  cursor: pointer;
   color: var(--contact-muted);
   font-family: var(--contact-sans);
   font-size: clamp(0.95rem, 1.15vw, 1.25rem);
@@ -422,7 +427,7 @@
 }
 
 .contact-page-form[hidden] {
-  display: none;
+  display: none !important;
 }
 
 .contact-form__row {

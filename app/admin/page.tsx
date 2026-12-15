@@ -131,7 +131,7 @@ export default function AdminDashboardPage() {
           {categoryList.map((cat) => (
             <div key={cat.slug} className="admin-selection-card">
               <img
-                src={cat.hero.visual || "/assets/bythesea-card-cover.avif"}
+                src={cat.hero.visual || "/assets/gujarat/saurashtra-diu-pool.jpg"}
                 alt={cat.name}
                 className="admin-selection-card__img"
               />

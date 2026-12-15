@@ -19,6 +19,7 @@ import {
   initSelectionCardsReveal,
   initNextCategoryScrollRedirect,
 } from "./coastal-haven-scripts";
+import { initReferenceEditorialAnimations } from "@/lib/reference-animations";
 import { useInteractions } from "@/lib/interactions";
 
 // =========================================================================
@@ -26,7 +27,7 @@ import { useInteractions } from "@/lib/interactions";
 // =========================================================================
 const WHY_INVEST_ITEMS: WhyInvestItem[] = [
   {
-    imageSrc: "/assets/selection/bythesea/coastal-luxury-pool-view.avif",
+    imageSrc: "/assets/gujarat/saurashtra-diu-pool.jpg",
     imageAlt: "Frontline Scarcity waterfront villa pool overlooking the bay",
     title: (
       <>
@@ -39,7 +40,7 @@ const WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: false,
   },
   {
-    imageSrc: "/assets/women-montenegro.avif",
+    imageSrc: "/assets/gujarat/saurashtra-somnath-resort.jpg",
     imageAlt: "Proven Price Premiums for luxury coastal residences",
     title: (
       <>
@@ -52,7 +53,7 @@ const WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: true,
   },
   {
-    imageSrc: "/assets/selection/bythesea/luxury-hotel-resort.avif",
+    imageSrc: "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
     imageAlt: "Lucrative year-round rental yields in coastal destination",
     title: (
       <>
@@ -65,7 +66,7 @@ const WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: false,
   },
   {
-    imageSrc: "/assets/selection/bythesea/mediterranean-yachts-cove.avif",
+    imageSrc: "/assets/gujarat/saurashtra-bhav-vilas-palace.jpg",
     imageAlt: "Exclusive marina and yachting lifestyle",
     title: (
       <>
@@ -78,7 +79,7 @@ const WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: true,
   },
   {
-    imageSrc: "/assets/selection/bythesea/luxury-coastal-villa-view.avif",
+    imageSrc: "/assets/gujarat/saurashtra-porbandar-palace.jpg",
     imageAlt: "Enduring liquidity and frontline sea view villa",
     title: (
       <>
@@ -101,7 +102,7 @@ const WHY_INVEST_QUOTE: WhyInvestQuote = {
 export default function CoastalHavenPage() {
   const router = useRouter();
   const { content } = useSiteContent();
-  const { category } = useCategoryContent("coastal-haven");
+  const { category, isLoading: isCategoryLoading } = useCategoryContent("coastal-haven");
   const {
     isSelectionOpen,
     setIsSelectionOpen,
@@ -176,6 +177,11 @@ export default function CoastalHavenPage() {
       if (cleanup) cleanup();
     };
   }, []);
+
+  useEffect(() => {
+    if (isCategoryLoading || !containerRef.current) return;
+    return initReferenceEditorialAnimations(containerRef.current);
+  }, [isCategoryLoading]);
 
   useEffect(() => {
     if (isOpeningFromDock) return;
@@ -355,7 +361,7 @@ export default function CoastalHavenPage() {
               {/* === Hero Center Visual START === */}
               <div ref={visualRef} className="about-visual-wrapper">
                 <img
-                  src={category?.hero?.visual || "/assets/bythesea-card-cover.avif"}
+                  src={category?.hero?.visual || "/assets/gujarat/saurashtra-diu-pool.jpg"}
                   alt={category?.hero?.visualAlt || "Coastal Haven Luxury Waterfront Residences"}
                   fetchPriority="high"
                   decoding="sync"
@@ -431,9 +437,9 @@ export default function CoastalHavenPage() {
             <div className="page-blog-bottom">
               <figure className="blog-img">
                 <img
-                  src={category?.whyInvestQuote?.image || "/assets/selection/bythesea/coastal-ocean-waves.avif"}
+                  src={category?.whyInvestQuote?.image || "/assets/gujarat/saurashtra-somnath-coast.jpg"}
                   alt={category?.whyInvestQuote?.imageAlt || category?.name || "Coastal Haven Waterfront Living"}
-                  loading="lazy"
+                  loading="eager"
                   decoding="async"
                 />
               </figure>
@@ -453,7 +459,7 @@ export default function CoastalHavenPage() {
           {/* === Background Parallax Section (1) START === */}
           <section className="background-image-parallax category-parallax">
             <div className="background-image-parallax-inner category-parallax__viewport">
-              <img src="/assets/selection/bythesea/coastal-parallax-one.avif" alt="Panoramic Mediterranean shoreline and beachfront residences" loading="lazy" decoding="async" />
+              <img src="/assets/gujarat/saurashtra-somnath-coast.jpg" alt="Panoramic Mediterranean shoreline and beachfront residences" loading="eager" decoding="async" />
             </div>
           </section>
           {/* === Background Parallax Section (1) END === */}
@@ -487,7 +493,7 @@ export default function CoastalHavenPage() {
           {/* === Background Parallax Section (2) START === */}
           <section className="background-image-parallax category-parallax">
             <div className="background-image-parallax-inner category-parallax__viewport">
-              <img src="/assets/selection/bythesea/amalfi-coast-panoramic.avif" alt="Sun-drenched coastal cliffs and azure waters" loading="lazy" decoding="async" />
+              <img src="/assets/gujarat/saurashtra-gir-forest.jpg" alt="Sun-drenched coastal cliffs and azure waters" loading="eager" decoding="async" />
             </div>
           </section>
           {/* === Background Parallax Section (2) END === */}
@@ -535,9 +541,9 @@ export default function CoastalHavenPage() {
               <div className="move-next-category-image">
                 <div className="move-next-category-image-wrapper">
                   <img
-                    src="/assets/selection/evergreen/evergreen-big-image.avif"
+                    src="/assets/gujarat/south-saputara-resort.jpg"
                     alt="Serene Greens"
-                    loading="lazy"
+                    loading="eager"
                     decoding="async"
                   />
                   <div className="move-next-category-overlay" />

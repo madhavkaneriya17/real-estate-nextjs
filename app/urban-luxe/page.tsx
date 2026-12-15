@@ -16,11 +16,12 @@ import {
   initSelectionCardsReveal,
   initNextCategoryScrollRedirect,
 } from "./urban-luxe-scripts";
+import { initReferenceEditorialAnimations } from "@/lib/reference-animations";
 import { useInteractions } from "@/lib/interactions";
 
 const URBAN_LUXE_WHY_INVEST_ITEMS: WhyInvestItem[] = [
   {
-    imageSrc: "/assets/selection/urbanliving/urban-living-stats-1_converted.avif",
+    imageSrc: "/assets/gujarat/central-cambay-resort-1.jpg",
     imageAlt: "Historic city street at dusk with outdoor cafe seating",
     title: (
       <>
@@ -33,7 +34,7 @@ const URBAN_LUXE_WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: false,
   },
   {
-    imageSrc: "/assets/selection/urbanliving/urban-living-stats-2_converted.avif",
+    imageSrc: "/assets/gujarat/central-cambay-resort-2.jpg",
     imageAlt: "Woman standing between classical stone columns in an urban setting",
     title: (
       <>
@@ -46,7 +47,7 @@ const URBAN_LUXE_WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: true,
   },
   {
-    imageSrc: "/assets/selection/urbanliving/urban-living-stats-3_converted.avif",
+    imageSrc: "/assets/gujarat/vadodara-laxmi-vilas-1.jpg",
     imageAlt: "Couple dining at a candlelit outdoor table at night",
     title: (
       <>
@@ -59,7 +60,7 @@ const URBAN_LUXE_WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: false,
   },
   {
-    imageSrc: "/assets/selection/urbanliving/urban-living-third-intro_converted.avif",
+    imageSrc: "/assets/gujarat/central-ahmedabad-riverfront-1.jpg",
     imageAlt: "Modern architectural facade in vibrant city district",
     title: (
       <>
@@ -72,7 +73,7 @@ const URBAN_LUXE_WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: true,
   },
   {
-    imageSrc: "/assets/selection/urbanliving/square-urban-living.avif",
+    imageSrc: "/assets/gujarat/vadodara-laxmi-vilas-2.jpg",
     imageAlt: "Luxury urban residence interior with panoramic city view",
     title: (
       <>
@@ -89,7 +90,7 @@ const URBAN_LUXE_WHY_INVEST_ITEMS: WhyInvestItem[] = [
 export default function UrbanLuxePage() {
   const router = useRouter();
   const { content } = useSiteContent();
-  const { category } = useCategoryContent("urban-luxe");
+  const { category, isLoading: isCategoryLoading } = useCategoryContent("urban-luxe");
   const {
     isSelectionOpen,
     setIsSelectionOpen,
@@ -164,6 +165,11 @@ export default function UrbanLuxePage() {
       if (cleanup) cleanup();
     };
   }, []);
+
+  useEffect(() => {
+    if (isCategoryLoading || !containerRef.current) return;
+    return initReferenceEditorialAnimations(containerRef.current);
+  }, [isCategoryLoading]);
 
   useEffect(() => {
     if (isOpeningFromDock) return;
@@ -345,7 +351,7 @@ export default function UrbanLuxePage() {
               {/* === Hero Center Visual START === */}
               <div ref={visualRef} className="about-visual-wrapper">
                 <img
-                  src={category?.hero?.visual || "/assets/urban-living-card-cover.avif"}
+                  src={category?.hero?.visual || "/assets/gujarat/central-cambay-resort-1.jpg"}
                   alt={category?.hero?.visualAlt || "Urban Luxe"}
                   fetchPriority="high"
                   decoding="sync"
@@ -421,7 +427,7 @@ export default function UrbanLuxePage() {
             <div className="page-blog-bottom">
               <figure className="blog-img">
                 <img
-                  src={category?.whyInvestQuote?.image || "/assets/selection/urbanliving/square-urban-living.avif"}
+                  src={category?.whyInvestQuote?.image || "/assets/gujarat/vadodara-laxmi-vilas-2.jpg"}
                   alt={category?.whyInvestQuote?.imageAlt || category?.name || "Urban Luxe"}
                 />
               </figure>
@@ -441,7 +447,7 @@ export default function UrbanLuxePage() {
           {/* === Background Parallax Section (1) START === */}
           <section className="background-image-parallax category-parallax">
             <div className="background-image-parallax-inner category-parallax__viewport">
-              <img src="/assets/selection/urbanliving/urban-living-second-intro.avif" alt="Urban destination" />
+              <img src="/assets/gujarat/central-ahmedabad-riverfront-2.jpg" alt="Urban destination" />
             </div>
           </section>
           {/* === Background Parallax Section (1) END === */}
@@ -475,7 +481,7 @@ export default function UrbanLuxePage() {
           {/* === Background Parallax Section (2) START === */}
           <section className="background-image-parallax category-parallax">
             <div className="background-image-parallax-inner category-parallax__viewport">
-              <img src="/assets/selection/urbanliving/urban-living-third-intro_converted.avif" alt="Urban destination" />
+              <img src="/assets/gujarat/central-ahmedabad-riverfront-1.jpg" alt="Urban destination" />
             </div>
           </section>
           {/* === Background Parallax Section (2) END === */}
@@ -523,7 +529,7 @@ export default function UrbanLuxePage() {
               <div className="move-next-category-image">
                 <div className="move-next-category-image-wrapper">
                   <img
-                    src="/assets/selection/raregems/limited-edition-hero-cover-4k.jpg"
+                    src="/assets/gujarat/kutch-rann-resort.jpg"
                     alt="Limited Edition"
                   />
                   <div className="move-next-category-overlay" />

@@ -8,7 +8,7 @@
       "email": "info@realevate.agency",
       "phone": "(+972) 54 60 20 690",
       "whatsapp": "+972546020690",
-      "address": "Montenegro, Cyprus & Georgia"
+      "address": "Ahmedabad, Vadodara, Saurashtra & Kutch, Gujarat"
     }
   },
   "hero": {
@@ -20,10 +20,10 @@
       "Elevating Life",
       "Elevating Life"
     ],
-    "tagline": "Invest in Exceptional Real Estate Properties in Cyprus, Montenegro, and Georgia.",
-    "priceBadge": "STARTING FROM 100,000€",
-    "heroImage": "/assets/hero-load-visual.avif",
-    "heroImageAlt": "Balcony overlooking coastal Montenegro"
+    "tagline": "Curated Luxury Stays, Heritage Palaces & Private Pool Villas Across Gujarat.",
+    "priceBadge": "STARTING FROM ₹12,500/NIGHT",
+    "heroImage": "/assets/gujarat/saurashtra-diu-pool.jpg",
+    "heroImageAlt": "Luxury infinity pool resort villa in Saurashtra, Gujarat"
   },
   "selectionCards": [
     {
@@ -32,7 +32,7 @@
       "title": "Saurashtra",
       "desc": "Coastal villas, private pool retreats & Gir-side sanctuaries across Saurashtra",
       "symbol": "/assets/small_logo.png",
-      "cover": "/assets/bythesea-card-cover.avif"
+      "cover": "/assets/gujarat/saurashtra-diu-pool.jpg"
     },
     {
       "id": "serene-greens",
@@ -40,7 +40,7 @@
       "title": "South Gujarat",
       "desc": "Lush farmhouses, Saputara hill stays & riverside estates in South Gujarat",
       "symbol": "/assets/small_logo.png",
-      "cover": "/assets/evergreen-card-cover.avif"
+      "cover": "/assets/gujarat/south-saputara-resort.jpg"
     },
     {
       "id": "urban-luxe",
@@ -48,7 +48,7 @@
       "title": "Central Gujarat",
       "desc": "Luxury penthouses, modern villas & heritage stays in Ahmedabad & Vadodara",
       "symbol": "/assets/small_logo.png",
-      "cover": "/assets/urban-living-card-cover.avif"
+      "cover": "/assets/gujarat/central-cambay-resort-1.jpg"
     },
     {
       "id": "limited-edition",
@@ -56,7 +56,7 @@
       "title": "North Gujarat & Kutch",
       "desc": "White Rann desert resorts, royal heritage villas & exclusive retreats",
       "symbol": "/assets/small_logo.png",
-      "cover": "/assets/rare-gems-card-cover.avif"
+      "cover": "/assets/gujarat/kutch-rann-resort.jpg"
     }
   ]
 }

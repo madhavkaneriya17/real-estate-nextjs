@@ -9,14 +9,14 @@ import { animatePriceBadgeBorder } from "@/lib/category-transitions";
 import { useSiteContent } from "@/lib/use-site-content";
 
 const getCoverSrcSet = (cover: string) => {
-  if (cover === "/assets/bythesea-card-cover.avif") {
-    return "/assets/bythesea-card-cover-500w.avif 500w, /assets/bythesea-card-cover.avif 1024w";
+  if (cover === "/assets/gujarat/saurashtra-diu-pool.jpg") {
+    return "/assets/gujarat/saurashtra-diu-pool.jpg 500w, /assets/gujarat/saurashtra-diu-pool.jpg 1024w";
   }
-  if (cover === "/assets/evergreen-card-cover.avif") {
-    return "/assets/evergreen-card-cover-500w.avif 500w, /assets/evergreen-card-cover.avif 1024w";
+  if (cover === "/assets/gujarat/south-saputara-resort.jpg") {
+    return "/assets/gujarat/south-saputara-resort.jpg 500w, /assets/gujarat/south-saputara-resort.jpg 1024w";
   }
-  if (cover === "/assets/urban-living-card-cover.avif") {
-    return "/assets/urban-living-card-cover-500w.avif 500w, /assets/urban-living-card-cover.avif 1024w";
+  if (cover === "/assets/gujarat/central-cambay-resort-1.jpg") {
+    return "/assets/gujarat/central-cambay-resort-1.jpg 500w, /assets/gujarat/central-cambay-resort-1.jpg 1024w";
   }
   return undefined;
 };
@@ -197,10 +197,10 @@ export default function Home() {
             {/* === Hero Center Visual START === */}
             <div ref={heroVisualRef} className="hero-visual-wrapper">
               <img
-                src={content.hero.heroImage || "/assets/hero-load-visual.avif"}
+                src={content.hero.heroImage || "/assets/gujarat/saurashtra-diu-pool.jpg"}
                 srcSet={
-                  !content.hero.heroImage || content.hero.heroImage === "/assets/hero-load-visual.avif"
-                    ? "/assets/hero-load-visual-400w.avif 400w, /assets/hero-load-visual.avif 800w"
+                  !content.hero.heroImage || content.hero.heroImage === "/assets/gujarat/saurashtra-diu-pool.jpg"
+                    ? "/assets/gujarat/saurashtra-diu-pool.jpg 400w, /assets/gujarat/saurashtra-diu-pool.jpg 800w"
                     : undefined
                 }
                 sizes="(max-width: 640px) 240px, 360px"

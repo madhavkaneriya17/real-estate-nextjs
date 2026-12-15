@@ -30,9 +30,13 @@
   position: relative;
   width: 100%;
   min-height: 100svh;
-  background-color: var(--selection-bg, #e3e5eb);
+  background-color: var(--about-bg, #FFFFFF);
   color: var(--about-text-dark);
   overflow-x: clip;
+}
+
+.about-viewport-root:has(.selection-container.visible) {
+  background-color: var(--selection-bg, #e3e5eb);
 }
 
 .about-viewport-root .selection-container {

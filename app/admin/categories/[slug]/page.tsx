@@ -96,7 +96,7 @@ export default function AdminCategoryDetailPage({
   const handleAddSlide = () => {
     if (!category) return;
     const newSlide: GallerySlideItem = {
-      src: "/assets/BTS-1.avif",
+      src: "/assets/gujarat/saurashtra-diu-pool.jpg",
       alt: "New luxury gallery photograph",
     };
     setCategory({
@@ -178,7 +178,7 @@ export default function AdminCategoryDetailPage({
     const newItem: WhyInvestItemData = {
       title: "New Investment Advantage",
       text: "Description of capital appreciation, luxury lifestyle, or rental yields.",
-      imageSrc: "/assets/women-montenegro.avif",
+      imageSrc: "/assets/gujarat/saurashtra-somnath-resort.jpg",
       imageAlt: "Investment advantage",
       reverse: false,
     };
@@ -682,7 +682,7 @@ export default function AdminCategoryDetailPage({
                 }}
               >
                 <img
-                  src={category.whyInvestQuote?.image || "/assets/BTS-1.avif"}
+                  src={category.whyInvestQuote?.image || "/assets/gujarat/saurashtra-diu-pool.jpg"}
                   alt={category.whyInvestQuote?.name || "Quote feature"}
                   style={{ width: "100%", height: "100%", objectFit: "cover" }}
                 />

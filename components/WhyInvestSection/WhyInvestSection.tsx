@@ -32,7 +32,7 @@ export interface WhyInvestSectionProps {
 export const ABOUT_PAGE_WHY_INVEST_ITEMS: WhyInvestItem[] = [
   {
     index: "(01)",
-    imageSrc: "/assets/strategic-location-converted.avif",
+    imageSrc: "/assets/gujarat/vadodara-laxmi-vilas-1.jpg",
     imageAlt: "Luxury coastal marina with yachts and palm trees",
     title: (
       <>
@@ -46,7 +46,7 @@ export const ABOUT_PAGE_WHY_INVEST_ITEMS: WhyInvestItem[] = [
   },
   {
     index: "(02)",
-    imageSrc: "/assets/added-value-converted.avif",
+    imageSrc: "/assets/gujarat/central-cambay-resort-1.jpg",
     imageAlt: "Modern waterfront development at golden hour",
     title: (
       <>
@@ -60,7 +60,7 @@ export const ABOUT_PAGE_WHY_INVEST_ITEMS: WhyInvestItem[] = [
   },
   {
     index: "(03)",
-    imageSrc: "/assets/masterplan-development-converted.avif",
+    imageSrc: "/assets/gujarat/south-saputara-resort.jpg",
     imageAlt: "People enjoying outdoor dining by the sea",
     title: (
       <>
@@ -74,7 +74,7 @@ export const ABOUT_PAGE_WHY_INVEST_ITEMS: WhyInvestItem[] = [
   },
   {
     index: "(04)",
-    imageSrc: "/assets/exceptional-management-converted.avif",
+    imageSrc: "/assets/gujarat/north-balaram-palace.jpg",
     imageAlt: "Clients toasting at an outdoor table overlooking a marina",
     title: (
       <>
@@ -90,7 +90,7 @@ export const ABOUT_PAGE_WHY_INVEST_ITEMS: WhyInvestItem[] = [
 
 export const DEFAULT_WHY_INVEST_ITEMS: WhyInvestItem[] = [
   {
-    imageSrc: "/assets/selection/urbanliving/urban-living-stats-1_converted.avif",
+    imageSrc: "/assets/gujarat/central-cambay-resort-1.jpg",
     imageAlt: "Historic city street at dusk with outdoor café seating",
     title: (
       <>
@@ -103,7 +103,7 @@ export const DEFAULT_WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: false,
   },
   {
-    imageSrc: "/assets/selection/urbanliving/urban-living-stats-2_converted.avif",
+    imageSrc: "/assets/gujarat/central-cambay-resort-2.jpg",
     imageAlt: "Woman standing between classical stone columns in an urban setting",
     title: (
       <>
@@ -116,7 +116,7 @@ export const DEFAULT_WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: true,
   },
   {
-    imageSrc: "/assets/selection/urbanliving/urban-living-stats-3_converted.avif",
+    imageSrc: "/assets/gujarat/vadodara-laxmi-vilas-1.jpg",
     imageAlt: "Couple dining at a candlelit outdoor table at night",
     title: (
       <>
@@ -138,7 +138,7 @@ export const DEFAULT_WHY_INVEST_QUOTE: WhyInvestQuote = {
 
 export const COASTAL_HAVEN_WHY_INVEST_ITEMS: WhyInvestItem[] = [
   {
-    imageSrc: "/assets/BTS-2.avif",
+    imageSrc: "/assets/gujarat/saurashtra-somnath-resort.jpg",
     imageAlt: "High Demand Waterfront property",
     title: (
       <>
@@ -151,7 +151,7 @@ export const COASTAL_HAVEN_WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: false,
   },
   {
-    imageSrc: "/assets/women-montenegro.avif",
+    imageSrc: "/assets/gujarat/saurashtra-somnath-resort.jpg",
     imageAlt: "Price Premiums Beachfront property",
     title: (
       <>
@@ -164,7 +164,7 @@ export const COASTAL_HAVEN_WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: true,
   },
   {
-    imageSrc: "/assets/BTS-4.avif",
+    imageSrc: "/assets/gujarat/saurashtra-bhav-vilas-palace.jpg",
     imageAlt: "Limited Supply coastal homes",
     title: (
       <>
@@ -186,7 +186,7 @@ export const COASTAL_HAVEN_WHY_INVEST_QUOTE: WhyInvestQuote = {
 
 export const SERENE_GREENS_WHY_INVEST_ITEMS: WhyInvestItem[] = [
   {
-    imageSrc: "/assets/selection/evergreen/evergreen-stats-1_converted.avif",
+    imageSrc: "/assets/gujarat/south-saputara-resort.jpg",
     imageAlt: "Couple sitting together by a resort swimming pool",
     title: (
       <>
@@ -199,7 +199,7 @@ export const SERENE_GREENS_WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: false,
   },
   {
-    imageSrc: "/assets/selection/evergreen/evergreen-stats-2_converted.avif",
+    imageSrc: "/assets/gujarat/south-saputara-hills-1.jpg",
     imageAlt: "Aerial view of a master-planned green community with tree-lined streets",
     title: (
       <>
@@ -212,7 +212,7 @@ export const SERENE_GREENS_WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: true,
   },
   {
-    imageSrc: "/assets/selection/evergreen/evergreen-stats-3_converted.avif",
+    imageSrc: "/assets/gujarat/south-saputara-hills-2.jpg",
     imageAlt: "Hand wearing a white golf glove gripping a golf club",
     title: (
       <>
@@ -225,7 +225,7 @@ export const SERENE_GREENS_WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: false,
   },
   {
-    imageSrc: "/assets/selection/evergreen/evergreen-stats-4_converted.avif",
+    imageSrc: "/assets/gujarat/south-kevadia-unity.jpg",
     imageAlt: "Grandfather giving his grandson a piggyback ride on a golf course",
     title: (
       <>
@@ -238,7 +238,7 @@ export const SERENE_GREENS_WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: true,
   },
   {
-    imageSrc: "/assets/selection/evergreen/evergreen-stats-5_converted.avif",
+    imageSrc: "/assets/gujarat/north-balaram-palace.jpg",
     imageAlt: "Family having a picnic on a grassy lawn in a park",
     title: (
       <>
@@ -321,7 +321,7 @@ export default function WhyInvestSection({
                       <img
                         src={item.imageSrc}
                         alt={item.imageAlt || ""}
-                        loading="lazy"
+                        loading="eager"
                         decoding="async"
                       />
                     </Link>
@@ -329,7 +329,7 @@ export default function WhyInvestSection({
                     <img
                       src={item.imageSrc}
                       alt={item.imageAlt || ""}
-                      loading="lazy"
+                      loading="eager"
                       decoding="async"
                     />
                   )}
@@ -343,7 +343,7 @@ export default function WhyInvestSection({
                       <img
                         src={item.imageSrc}
                         alt={item.imageAlt || ""}
-                        loading="lazy"
+                        loading="eager"
                         decoding="async"
                       />
                     </Link>
@@ -351,7 +351,7 @@ export default function WhyInvestSection({
                     <img
                       src={item.imageSrc}
                       alt={item.imageAlt || ""}
-                      loading="lazy"
+                      loading="eager"
                       decoding="async"
                     />
                   )}

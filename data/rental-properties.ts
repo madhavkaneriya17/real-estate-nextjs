@@ -67,12 +67,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 330000,
     "bedrooms": 3,
     "maxGuests": 6,
-    "image": "/assets/selection/bythesea/coastal-luxury-pool-view.avif",
+    "image": "/assets/gujarat/saurashtra-somnath-resort.jpg",
     "images": [
-      "/assets/selection/bythesea/coastal-luxury-pool-view.avif",
-      "/assets/selection/bythesea/luxury-hotel-resort.avif",
-      "/assets/selection/bythesea/luxury-coastal-villa-view.avif",
-      "/assets/selection/bythesea/mediterranean-yachts-cove.avif"
+      "/assets/gujarat/saurashtra-somnath-resort.jpg",
+      "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
+      "/assets/gujarat/saurashtra-bhav-vilas-palace.jpg",
+      "/assets/gujarat/saurashtra-porbandar-palace.jpg"
     ],
     "amenities": [
       "Private Pool",
@@ -95,12 +95,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 400000,
     "bedrooms": 4,
     "maxGuests": 9,
-    "image": "/assets/selection/bythesea/luxury-hotel-resort.avif",
+    "image": "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
     "images": [
-      "/assets/selection/bythesea/luxury-hotel-resort.avif",
-      "/assets/selection/bythesea/luxury-coastal-villa-view.avif",
-      "/assets/selection/bythesea/mediterranean-yachts-cove.avif",
-      "/assets/BTS-2.avif"
+      "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
+      "/assets/gujarat/saurashtra-bhav-vilas-palace.jpg",
+      "/assets/gujarat/saurashtra-porbandar-palace.jpg",
+      "/assets/gujarat/saurashtra-somnath-coast.jpg"
     ],
     "amenities": [
       "Private Pool",
@@ -123,12 +123,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 470000,
     "bedrooms": 5,
     "maxGuests": 12,
-    "image": "/assets/selection/bythesea/luxury-coastal-villa-view.avif",
+    "image": "/assets/gujarat/saurashtra-bhav-vilas-palace.jpg",
     "images": [
-      "/assets/selection/bythesea/luxury-coastal-villa-view.avif",
-      "/assets/selection/bythesea/mediterranean-yachts-cove.avif",
-      "/assets/BTS-2.avif",
-      "/assets/selection/bythesea/coastal-luxury-pool-view.avif"
+      "/assets/gujarat/saurashtra-bhav-vilas-palace.jpg",
+      "/assets/gujarat/saurashtra-porbandar-palace.jpg",
+      "/assets/gujarat/saurashtra-somnath-coast.jpg",
+      "/assets/gujarat/saurashtra-gir-forest.jpg"
     ],
     "amenities": [
       "Private Pool",
@@ -151,12 +151,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 270000,
     "bedrooms": 3,
     "maxGuests": 6,
-    "image": "/assets/selection/bythesea/luxury-hotel-resort.avif",
+    "image": "/assets/gujarat/saurashtra-bhav-vilas-palace.jpg",
     "images": [
-      "/assets/selection/bythesea/luxury-hotel-resort.avif",
-      "/assets/selection/bythesea/luxury-coastal-villa-view.avif",
-      "/assets/selection/bythesea/mediterranean-yachts-cove.avif",
-      "/assets/BTS-2.avif"
+      "/assets/gujarat/saurashtra-bhav-vilas-palace.jpg",
+      "/assets/gujarat/saurashtra-porbandar-palace.jpg",
+      "/assets/gujarat/saurashtra-somnath-coast.jpg",
+      "/assets/gujarat/saurashtra-gir-forest.jpg"
     ],
     "amenities": [
       "Private Lawn",
@@ -178,12 +178,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 340000,
     "bedrooms": 4,
     "maxGuests": 9,
-    "image": "/assets/selection/bythesea/luxury-coastal-villa-view.avif",
+    "image": "/assets/gujarat/saurashtra-porbandar-palace.jpg",
     "images": [
-      "/assets/selection/bythesea/luxury-coastal-villa-view.avif",
-      "/assets/selection/bythesea/mediterranean-yachts-cove.avif",
-      "/assets/BTS-2.avif",
-      "/assets/selection/bythesea/coastal-luxury-pool-view.avif"
+      "/assets/gujarat/saurashtra-porbandar-palace.jpg",
+      "/assets/gujarat/saurashtra-somnath-coast.jpg",
+      "/assets/gujarat/saurashtra-gir-forest.jpg",
+      "/assets/gujarat/saurashtra-diu-pool.jpg"
     ],
     "amenities": [
       "Private Lawn",
@@ -205,12 +205,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 410000,
     "bedrooms": 5,
     "maxGuests": 12,
-    "image": "/assets/selection/bythesea/mediterranean-yachts-cove.avif",
+    "image": "/assets/gujarat/saurashtra-somnath-coast.jpg",
     "images": [
-      "/assets/selection/bythesea/mediterranean-yachts-cove.avif",
-      "/assets/BTS-2.avif",
-      "/assets/selection/bythesea/coastal-luxury-pool-view.avif",
-      "/assets/selection/bythesea/luxury-hotel-resort.avif"
+      "/assets/gujarat/saurashtra-somnath-coast.jpg",
+      "/assets/gujarat/saurashtra-gir-forest.jpg",
+      "/assets/gujarat/saurashtra-diu-pool.jpg",
+      "/assets/gujarat/saurashtra-somnath-resort.jpg"
     ],
     "amenities": [
       "Private Lawn",
@@ -232,12 +232,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 370000,
     "bedrooms": 3,
     "maxGuests": 6,
-    "image": "/assets/selection/bythesea/luxury-coastal-villa-view.avif",
+    "image": "/assets/gujarat/saurashtra-bhav-vilas-palace.jpg",
     "images": [
-      "/assets/selection/bythesea/luxury-coastal-villa-view.avif",
-      "/assets/selection/bythesea/mediterranean-yachts-cove.avif",
-      "/assets/BTS-2.avif",
-      "/assets/selection/bythesea/coastal-luxury-pool-view.avif"
+      "/assets/gujarat/saurashtra-bhav-vilas-palace.jpg",
+      "/assets/gujarat/saurashtra-porbandar-palace.jpg",
+      "/assets/gujarat/saurashtra-somnath-coast.jpg",
+      "/assets/gujarat/saurashtra-gir-forest.jpg"
     ],
     "amenities": [
       "Scenic View Deck",
@@ -259,12 +259,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 440000,
     "bedrooms": 4,
     "maxGuests": 9,
-    "image": "/assets/selection/bythesea/mediterranean-yachts-cove.avif",
+    "image": "/assets/gujarat/saurashtra-porbandar-palace.jpg",
     "images": [
-      "/assets/selection/bythesea/mediterranean-yachts-cove.avif",
-      "/assets/BTS-2.avif",
-      "/assets/selection/bythesea/coastal-luxury-pool-view.avif",
-      "/assets/selection/bythesea/luxury-hotel-resort.avif"
+      "/assets/gujarat/saurashtra-porbandar-palace.jpg",
+      "/assets/gujarat/saurashtra-somnath-coast.jpg",
+      "/assets/gujarat/saurashtra-gir-forest.jpg",
+      "/assets/gujarat/saurashtra-diu-pool.jpg"
     ],
     "amenities": [
       "Scenic View Deck",
@@ -286,12 +286,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 510000,
     "bedrooms": 5,
     "maxGuests": 12,
-    "image": "/assets/BTS-2.avif",
+    "image": "/assets/gujarat/saurashtra-somnath-coast.jpg",
     "images": [
-      "/assets/BTS-2.avif",
-      "/assets/selection/bythesea/coastal-luxury-pool-view.avif",
-      "/assets/selection/bythesea/luxury-hotel-resort.avif",
-      "/assets/selection/bythesea/luxury-coastal-villa-view.avif"
+      "/assets/gujarat/saurashtra-somnath-coast.jpg",
+      "/assets/gujarat/saurashtra-gir-forest.jpg",
+      "/assets/gujarat/saurashtra-diu-pool.jpg",
+      "/assets/gujarat/saurashtra-somnath-resort.jpg"
     ],
     "amenities": [
       "Scenic View Deck",
@@ -313,12 +313,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 280000,
     "bedrooms": 3,
     "maxGuests": 6,
-    "image": "/assets/selection/bythesea/mediterranean-yachts-cove.avif",
+    "image": "/assets/gujarat/saurashtra-bhav-vilas-palace.jpg",
     "images": [
-      "/assets/selection/bythesea/mediterranean-yachts-cove.avif",
-      "/assets/BTS-2.avif",
-      "/assets/selection/bythesea/coastal-luxury-pool-view.avif",
-      "/assets/selection/bythesea/luxury-hotel-resort.avif"
+      "/assets/gujarat/saurashtra-bhav-vilas-palace.jpg",
+      "/assets/gujarat/saurashtra-porbandar-palace.jpg",
+      "/assets/gujarat/saurashtra-somnath-coast.jpg",
+      "/assets/gujarat/saurashtra-gir-forest.jpg"
     ],
     "amenities": [
       "Gated Security",
@@ -340,12 +340,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 350000,
     "bedrooms": 4,
     "maxGuests": 9,
-    "image": "/assets/BTS-2.avif",
+    "image": "/assets/gujarat/saurashtra-porbandar-palace.jpg",
     "images": [
-      "/assets/BTS-2.avif",
-      "/assets/selection/bythesea/coastal-luxury-pool-view.avif",
-      "/assets/selection/bythesea/luxury-hotel-resort.avif",
-      "/assets/selection/bythesea/luxury-coastal-villa-view.avif"
+      "/assets/gujarat/saurashtra-porbandar-palace.jpg",
+      "/assets/gujarat/saurashtra-somnath-coast.jpg",
+      "/assets/gujarat/saurashtra-gir-forest.jpg",
+      "/assets/gujarat/saurashtra-diu-pool.jpg"
     ],
     "amenities": [
       "Gated Security",
@@ -367,12 +367,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 420000,
     "bedrooms": 5,
     "maxGuests": 12,
-    "image": "/assets/selection/bythesea/coastal-luxury-pool-view.avif",
+    "image": "/assets/gujarat/saurashtra-somnath-coast.jpg",
     "images": [
-      "/assets/selection/bythesea/coastal-luxury-pool-view.avif",
-      "/assets/selection/bythesea/luxury-hotel-resort.avif",
-      "/assets/selection/bythesea/luxury-coastal-villa-view.avif",
-      "/assets/selection/bythesea/mediterranean-yachts-cove.avif"
+      "/assets/gujarat/saurashtra-somnath-coast.jpg",
+      "/assets/gujarat/saurashtra-gir-forest.jpg",
+      "/assets/gujarat/saurashtra-diu-pool.jpg",
+      "/assets/gujarat/saurashtra-somnath-resort.jpg"
     ],
     "amenities": [
       "Gated Security",
@@ -394,12 +394,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 350000,
     "bedrooms": 3,
     "maxGuests": 6,
-    "image": "/assets/BTS-2.avif",
+    "image": "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
     "images": [
-      "/assets/BTS-2.avif",
-      "/assets/selection/bythesea/coastal-luxury-pool-view.avif",
-      "/assets/selection/bythesea/luxury-hotel-resort.avif",
-      "/assets/selection/bythesea/luxury-coastal-villa-view.avif"
+      "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
+      "/assets/gujarat/saurashtra-bhav-vilas-palace.jpg",
+      "/assets/gujarat/saurashtra-porbandar-palace.jpg",
+      "/assets/gujarat/saurashtra-somnath-coast.jpg"
     ],
     "amenities": [
       "Royal Courtyard",
@@ -421,12 +421,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 420000,
     "bedrooms": 4,
     "maxGuests": 9,
-    "image": "/assets/selection/bythesea/coastal-luxury-pool-view.avif",
+    "image": "/assets/gujarat/saurashtra-bhav-vilas-palace.jpg",
     "images": [
-      "/assets/selection/bythesea/coastal-luxury-pool-view.avif",
-      "/assets/selection/bythesea/luxury-hotel-resort.avif",
-      "/assets/selection/bythesea/luxury-coastal-villa-view.avif",
-      "/assets/selection/bythesea/mediterranean-yachts-cove.avif"
+      "/assets/gujarat/saurashtra-bhav-vilas-palace.jpg",
+      "/assets/gujarat/saurashtra-porbandar-palace.jpg",
+      "/assets/gujarat/saurashtra-somnath-coast.jpg",
+      "/assets/gujarat/saurashtra-gir-forest.jpg"
     ],
     "amenities": [
       "Royal Courtyard",
@@ -448,12 +448,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 490000,
     "bedrooms": 5,
     "maxGuests": 12,
-    "image": "/assets/selection/bythesea/luxury-hotel-resort.avif",
+    "image": "/assets/gujarat/saurashtra-porbandar-palace.jpg",
     "images": [
-      "/assets/selection/bythesea/luxury-hotel-resort.avif",
-      "/assets/selection/bythesea/luxury-coastal-villa-view.avif",
-      "/assets/selection/bythesea/mediterranean-yachts-cove.avif",
-      "/assets/BTS-2.avif"
+      "/assets/gujarat/saurashtra-porbandar-palace.jpg",
+      "/assets/gujarat/saurashtra-somnath-coast.jpg",
+      "/assets/gujarat/saurashtra-gir-forest.jpg",
+      "/assets/gujarat/saurashtra-diu-pool.jpg"
     ],
     "amenities": [
       "Royal Courtyard",
@@ -475,12 +475,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 340000,
     "bedrooms": 3,
     "maxGuests": 6,
-    "image": "/assets/serene-greens(3).avif",
+    "image": "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
     "images": [
-      "/assets/serene-greens(3).avif",
-      "/assets/serene-greens(4).avif",
-      "/assets/serene-greens(5).avif",
-      "/assets/selection/evergreen/evergreen-stats-4_converted.avif"
+      "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
+      "/assets/gujarat/north-balaram-palace.jpg",
+      "/assets/gujarat/south-saputara-resort.jpg",
+      "/assets/gujarat/south-saputara-hills-1.jpg"
     ],
     "amenities": [
       "Private Pool",
@@ -503,12 +503,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 410000,
     "bedrooms": 4,
     "maxGuests": 9,
-    "image": "/assets/serene-greens(4).avif",
+    "image": "/assets/gujarat/north-balaram-palace.jpg",
     "images": [
-      "/assets/serene-greens(4).avif",
-      "/assets/serene-greens(5).avif",
-      "/assets/selection/evergreen/evergreen-stats-4_converted.avif",
-      "/assets/selection/evergreen/square-evergreen.avif"
+      "/assets/gujarat/north-balaram-palace.jpg",
+      "/assets/gujarat/south-saputara-resort.jpg",
+      "/assets/gujarat/south-saputara-hills-1.jpg",
+      "/assets/gujarat/south-saputara-hills-2.jpg"
     ],
     "amenities": [
       "Private Pool",
@@ -531,12 +531,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 480000,
     "bedrooms": 5,
     "maxGuests": 12,
-    "image": "/assets/serene-greens(5).avif",
+    "image": "/assets/gujarat/south-saputara-resort.jpg",
     "images": [
-      "/assets/serene-greens(5).avif",
-      "/assets/selection/evergreen/evergreen-stats-4_converted.avif",
-      "/assets/selection/evergreen/square-evergreen.avif",
-      "/assets/serene-greens(3).avif"
+      "/assets/gujarat/south-saputara-resort.jpg",
+      "/assets/gujarat/south-saputara-hills-1.jpg",
+      "/assets/gujarat/south-saputara-hills-2.jpg",
+      "/assets/gujarat/south-kevadia-unity.jpg"
     ],
     "amenities": [
       "Private Pool",
@@ -559,12 +559,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 280000,
     "bedrooms": 3,
     "maxGuests": 6,
-    "image": "/assets/serene-greens(4).avif",
+    "image": "/assets/gujarat/south-saputara-hills-2.jpg",
     "images": [
-      "/assets/serene-greens(4).avif",
-      "/assets/serene-greens(5).avif",
-      "/assets/selection/evergreen/evergreen-stats-4_converted.avif",
-      "/assets/selection/evergreen/square-evergreen.avif"
+      "/assets/gujarat/south-saputara-hills-2.jpg",
+      "/assets/gujarat/south-kevadia-unity.jpg",
+      "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
+      "/assets/gujarat/north-balaram-palace.jpg"
     ],
     "amenities": [
       "Private Lawn",
@@ -586,12 +586,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 350000,
     "bedrooms": 4,
     "maxGuests": 9,
-    "image": "/assets/serene-greens(5).avif",
+    "image": "/assets/gujarat/south-kevadia-unity.jpg",
     "images": [
-      "/assets/serene-greens(5).avif",
-      "/assets/selection/evergreen/evergreen-stats-4_converted.avif",
-      "/assets/selection/evergreen/square-evergreen.avif",
-      "/assets/serene-greens(3).avif"
+      "/assets/gujarat/south-kevadia-unity.jpg",
+      "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
+      "/assets/gujarat/north-balaram-palace.jpg",
+      "/assets/gujarat/south-saputara-resort.jpg"
     ],
     "amenities": [
       "Private Lawn",
@@ -613,12 +613,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 420000,
     "bedrooms": 5,
     "maxGuests": 12,
-    "image": "/assets/selection/evergreen/evergreen-stats-4_converted.avif",
+    "image": "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
     "images": [
-      "/assets/selection/evergreen/evergreen-stats-4_converted.avif",
-      "/assets/selection/evergreen/square-evergreen.avif",
-      "/assets/serene-greens(3).avif",
-      "/assets/serene-greens(4).avif"
+      "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
+      "/assets/gujarat/north-balaram-palace.jpg",
+      "/assets/gujarat/south-saputara-resort.jpg",
+      "/assets/gujarat/south-saputara-hills-1.jpg"
     ],
     "amenities": [
       "Private Lawn",
@@ -640,12 +640,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 380000,
     "bedrooms": 3,
     "maxGuests": 6,
-    "image": "/assets/serene-greens(5).avif",
+    "image": "/assets/gujarat/south-saputara-hills-2.jpg",
     "images": [
-      "/assets/serene-greens(5).avif",
-      "/assets/selection/evergreen/evergreen-stats-4_converted.avif",
-      "/assets/selection/evergreen/square-evergreen.avif",
-      "/assets/serene-greens(3).avif"
+      "/assets/gujarat/south-saputara-hills-2.jpg",
+      "/assets/gujarat/south-kevadia-unity.jpg",
+      "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
+      "/assets/gujarat/north-balaram-palace.jpg"
     ],
     "amenities": [
       "Scenic View Deck",
@@ -667,12 +667,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 450000,
     "bedrooms": 4,
     "maxGuests": 9,
-    "image": "/assets/selection/evergreen/evergreen-stats-4_converted.avif",
+    "image": "/assets/gujarat/south-kevadia-unity.jpg",
     "images": [
-      "/assets/selection/evergreen/evergreen-stats-4_converted.avif",
-      "/assets/selection/evergreen/square-evergreen.avif",
-      "/assets/serene-greens(3).avif",
-      "/assets/serene-greens(4).avif"
+      "/assets/gujarat/south-kevadia-unity.jpg",
+      "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
+      "/assets/gujarat/north-balaram-palace.jpg",
+      "/assets/gujarat/south-saputara-resort.jpg"
     ],
     "amenities": [
       "Scenic View Deck",
@@ -694,12 +694,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 520000,
     "bedrooms": 5,
     "maxGuests": 12,
-    "image": "/assets/selection/evergreen/square-evergreen.avif",
+    "image": "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
     "images": [
-      "/assets/selection/evergreen/square-evergreen.avif",
-      "/assets/serene-greens(3).avif",
-      "/assets/serene-greens(4).avif",
-      "/assets/serene-greens(5).avif"
+      "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
+      "/assets/gujarat/north-balaram-palace.jpg",
+      "/assets/gujarat/south-saputara-resort.jpg",
+      "/assets/gujarat/south-saputara-hills-1.jpg"
     ],
     "amenities": [
       "Scenic View Deck",
@@ -721,12 +721,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 290000,
     "bedrooms": 3,
     "maxGuests": 6,
-    "image": "/assets/selection/evergreen/evergreen-stats-4_converted.avif",
+    "image": "/assets/gujarat/south-kevadia-unity.jpg",
     "images": [
-      "/assets/selection/evergreen/evergreen-stats-4_converted.avif",
-      "/assets/selection/evergreen/square-evergreen.avif",
-      "/assets/serene-greens(3).avif",
-      "/assets/serene-greens(4).avif"
+      "/assets/gujarat/south-kevadia-unity.jpg",
+      "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
+      "/assets/gujarat/north-balaram-palace.jpg",
+      "/assets/gujarat/south-saputara-resort.jpg"
     ],
     "amenities": [
       "Gated Security",
@@ -748,12 +748,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 360000,
     "bedrooms": 4,
     "maxGuests": 9,
-    "image": "/assets/selection/evergreen/square-evergreen.avif",
+    "image": "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
     "images": [
-      "/assets/selection/evergreen/square-evergreen.avif",
-      "/assets/serene-greens(3).avif",
-      "/assets/serene-greens(4).avif",
-      "/assets/serene-greens(5).avif"
+      "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
+      "/assets/gujarat/north-balaram-palace.jpg",
+      "/assets/gujarat/south-saputara-resort.jpg",
+      "/assets/gujarat/south-saputara-hills-1.jpg"
     ],
     "amenities": [
       "Gated Security",
@@ -775,12 +775,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 430000,
     "bedrooms": 5,
     "maxGuests": 12,
-    "image": "/assets/serene-greens(3).avif",
+    "image": "/assets/gujarat/north-balaram-palace.jpg",
     "images": [
-      "/assets/serene-greens(3).avif",
-      "/assets/serene-greens(4).avif",
-      "/assets/serene-greens(5).avif",
-      "/assets/selection/evergreen/evergreen-stats-4_converted.avif"
+      "/assets/gujarat/north-balaram-palace.jpg",
+      "/assets/gujarat/south-saputara-resort.jpg",
+      "/assets/gujarat/south-saputara-hills-1.jpg",
+      "/assets/gujarat/south-saputara-hills-2.jpg"
     ],
     "amenities": [
       "Gated Security",
@@ -802,12 +802,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 360000,
     "bedrooms": 3,
     "maxGuests": 6,
-    "image": "/assets/selection/evergreen/square-evergreen.avif",
+    "image": "/assets/gujarat/south-saputara-hills-2.jpg",
     "images": [
-      "/assets/selection/evergreen/square-evergreen.avif",
-      "/assets/serene-greens(3).avif",
-      "/assets/serene-greens(4).avif",
-      "/assets/serene-greens(5).avif"
+      "/assets/gujarat/south-saputara-hills-2.jpg",
+      "/assets/gujarat/south-kevadia-unity.jpg",
+      "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
+      "/assets/gujarat/north-balaram-palace.jpg"
     ],
     "amenities": [
       "Royal Courtyard",
@@ -829,12 +829,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 430000,
     "bedrooms": 4,
     "maxGuests": 9,
-    "image": "/assets/serene-greens(3).avif",
+    "image": "/assets/gujarat/south-kevadia-unity.jpg",
     "images": [
-      "/assets/serene-greens(3).avif",
-      "/assets/serene-greens(4).avif",
-      "/assets/serene-greens(5).avif",
-      "/assets/selection/evergreen/evergreen-stats-4_converted.avif"
+      "/assets/gujarat/south-kevadia-unity.jpg",
+      "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
+      "/assets/gujarat/north-balaram-palace.jpg",
+      "/assets/gujarat/south-saputara-resort.jpg"
     ],
     "amenities": [
       "Royal Courtyard",
@@ -856,12 +856,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 500000,
     "bedrooms": 5,
     "maxGuests": 12,
-    "image": "/assets/serene-greens(4).avif",
+    "image": "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
     "images": [
-      "/assets/serene-greens(4).avif",
-      "/assets/serene-greens(5).avif",
-      "/assets/selection/evergreen/evergreen-stats-4_converted.avif",
-      "/assets/selection/evergreen/square-evergreen.avif"
+      "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
+      "/assets/gujarat/north-balaram-palace.jpg",
+      "/assets/gujarat/south-saputara-resort.jpg",
+      "/assets/gujarat/south-saputara-hills-1.jpg"
     ],
     "amenities": [
       "Royal Courtyard",
@@ -883,12 +883,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 350000,
     "bedrooms": 3,
     "maxGuests": 6,
-    "image": "/assets/selection/urbanliving/urban-living-stats-1_converted.avif",
+    "image": "/assets/gujarat/vadodara-laxmi-vilas-2.jpg",
     "images": [
-      "/assets/selection/urbanliving/urban-living-stats-1_converted.avif",
-      "/assets/selection/urbanliving/urban-living-stats-2_converted.avif",
-      "/assets/selection/urbanliving/urban-living-stats-3_converted.avif",
-      "/assets/selection/urbanliving/urban-living-third-intro_converted.avif"
+      "/assets/gujarat/vadodara-laxmi-vilas-2.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-1.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-2.jpg",
+      "/assets/gujarat/central-cambay-resort-1.jpg"
     ],
     "amenities": [
       "Private Pool",
@@ -911,12 +911,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 420000,
     "bedrooms": 4,
     "maxGuests": 9,
-    "image": "/assets/selection/urbanliving/urban-living-stats-2_converted.avif",
+    "image": "/assets/gujarat/central-ahmedabad-riverfront-1.jpg",
     "images": [
-      "/assets/selection/urbanliving/urban-living-stats-2_converted.avif",
-      "/assets/selection/urbanliving/urban-living-stats-3_converted.avif",
-      "/assets/selection/urbanliving/urban-living-third-intro_converted.avif",
-      "/assets/selection/urbanliving/square-urban-living.avif"
+      "/assets/gujarat/central-ahmedabad-riverfront-1.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-2.jpg",
+      "/assets/gujarat/central-cambay-resort-1.jpg",
+      "/assets/gujarat/central-cambay-resort-2.jpg"
     ],
     "amenities": [
       "Private Pool",
@@ -939,12 +939,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 490000,
     "bedrooms": 5,
     "maxGuests": 12,
-    "image": "/assets/selection/urbanliving/urban-living-stats-3_converted.avif",
+    "image": "/assets/gujarat/central-ahmedabad-riverfront-2.jpg",
     "images": [
-      "/assets/selection/urbanliving/urban-living-stats-3_converted.avif",
-      "/assets/selection/urbanliving/urban-living-third-intro_converted.avif",
-      "/assets/selection/urbanliving/square-urban-living.avif",
-      "/assets/selection/urbanliving/urban-living-stats-1_converted.avif"
+      "/assets/gujarat/central-ahmedabad-riverfront-2.jpg",
+      "/assets/gujarat/central-cambay-resort-1.jpg",
+      "/assets/gujarat/central-cambay-resort-2.jpg",
+      "/assets/gujarat/vadodara-laxmi-vilas-1.jpg"
     ],
     "amenities": [
       "Private Pool",
@@ -967,12 +967,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 290000,
     "bedrooms": 3,
     "maxGuests": 6,
-    "image": "/assets/selection/urbanliving/urban-living-stats-2_converted.avif",
+    "image": "/assets/gujarat/central-cambay-resort-2.jpg",
     "images": [
-      "/assets/selection/urbanliving/urban-living-stats-2_converted.avif",
-      "/assets/selection/urbanliving/urban-living-stats-3_converted.avif",
-      "/assets/selection/urbanliving/urban-living-third-intro_converted.avif",
-      "/assets/selection/urbanliving/square-urban-living.avif"
+      "/assets/gujarat/central-cambay-resort-2.jpg",
+      "/assets/gujarat/vadodara-laxmi-vilas-1.jpg",
+      "/assets/gujarat/vadodara-laxmi-vilas-2.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-1.jpg"
     ],
     "amenities": [
       "Private Lawn",
@@ -994,12 +994,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 360000,
     "bedrooms": 4,
     "maxGuests": 9,
-    "image": "/assets/selection/urbanliving/urban-living-stats-3_converted.avif",
+    "image": "/assets/gujarat/vadodara-laxmi-vilas-1.jpg",
     "images": [
-      "/assets/selection/urbanliving/urban-living-stats-3_converted.avif",
-      "/assets/selection/urbanliving/urban-living-third-intro_converted.avif",
-      "/assets/selection/urbanliving/square-urban-living.avif",
-      "/assets/selection/urbanliving/urban-living-stats-1_converted.avif"
+      "/assets/gujarat/vadodara-laxmi-vilas-1.jpg",
+      "/assets/gujarat/vadodara-laxmi-vilas-2.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-1.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-2.jpg"
     ],
     "amenities": [
       "Private Lawn",
@@ -1021,12 +1021,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 430000,
     "bedrooms": 5,
     "maxGuests": 12,
-    "image": "/assets/selection/urbanliving/urban-living-third-intro_converted.avif",
+    "image": "/assets/gujarat/vadodara-laxmi-vilas-2.jpg",
     "images": [
-      "/assets/selection/urbanliving/urban-living-third-intro_converted.avif",
-      "/assets/selection/urbanliving/square-urban-living.avif",
-      "/assets/selection/urbanliving/urban-living-stats-1_converted.avif",
-      "/assets/selection/urbanliving/urban-living-stats-2_converted.avif"
+      "/assets/gujarat/vadodara-laxmi-vilas-2.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-1.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-2.jpg",
+      "/assets/gujarat/central-cambay-resort-1.jpg"
     ],
     "amenities": [
       "Private Lawn",
@@ -1048,12 +1048,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 390000,
     "bedrooms": 3,
     "maxGuests": 6,
-    "image": "/assets/selection/urbanliving/urban-living-stats-3_converted.avif",
+    "image": "/assets/gujarat/central-cambay-resort-2.jpg",
     "images": [
-      "/assets/selection/urbanliving/urban-living-stats-3_converted.avif",
-      "/assets/selection/urbanliving/urban-living-third-intro_converted.avif",
-      "/assets/selection/urbanliving/square-urban-living.avif",
-      "/assets/selection/urbanliving/urban-living-stats-1_converted.avif"
+      "/assets/gujarat/central-cambay-resort-2.jpg",
+      "/assets/gujarat/vadodara-laxmi-vilas-1.jpg",
+      "/assets/gujarat/vadodara-laxmi-vilas-2.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-1.jpg"
     ],
     "amenities": [
       "Scenic View Deck",
@@ -1075,12 +1075,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 460000,
     "bedrooms": 4,
     "maxGuests": 9,
-    "image": "/assets/selection/urbanliving/urban-living-third-intro_converted.avif",
+    "image": "/assets/gujarat/vadodara-laxmi-vilas-1.jpg",
     "images": [
-      "/assets/selection/urbanliving/urban-living-third-intro_converted.avif",
-      "/assets/selection/urbanliving/square-urban-living.avif",
-      "/assets/selection/urbanliving/urban-living-stats-1_converted.avif",
-      "/assets/selection/urbanliving/urban-living-stats-2_converted.avif"
+      "/assets/gujarat/vadodara-laxmi-vilas-1.jpg",
+      "/assets/gujarat/vadodara-laxmi-vilas-2.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-1.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-2.jpg"
     ],
     "amenities": [
       "Scenic View Deck",
@@ -1102,12 +1102,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 530000,
     "bedrooms": 5,
     "maxGuests": 12,
-    "image": "/assets/selection/urbanliving/square-urban-living.avif",
+    "image": "/assets/gujarat/vadodara-laxmi-vilas-2.jpg",
     "images": [
-      "/assets/selection/urbanliving/square-urban-living.avif",
-      "/assets/selection/urbanliving/urban-living-stats-1_converted.avif",
-      "/assets/selection/urbanliving/urban-living-stats-2_converted.avif",
-      "/assets/selection/urbanliving/urban-living-stats-3_converted.avif"
+      "/assets/gujarat/vadodara-laxmi-vilas-2.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-1.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-2.jpg",
+      "/assets/gujarat/central-cambay-resort-1.jpg"
     ],
     "amenities": [
       "Scenic View Deck",
@@ -1129,12 +1129,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 300000,
     "bedrooms": 3,
     "maxGuests": 6,
-    "image": "/assets/selection/urbanliving/urban-living-third-intro_converted.avif",
+    "image": "/assets/gujarat/vadodara-laxmi-vilas-1.jpg",
     "images": [
-      "/assets/selection/urbanliving/urban-living-third-intro_converted.avif",
-      "/assets/selection/urbanliving/square-urban-living.avif",
-      "/assets/selection/urbanliving/urban-living-stats-1_converted.avif",
-      "/assets/selection/urbanliving/urban-living-stats-2_converted.avif"
+      "/assets/gujarat/vadodara-laxmi-vilas-1.jpg",
+      "/assets/gujarat/vadodara-laxmi-vilas-2.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-1.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-2.jpg"
     ],
     "amenities": [
       "Gated Security",
@@ -1156,12 +1156,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 370000,
     "bedrooms": 4,
     "maxGuests": 9,
-    "image": "/assets/selection/urbanliving/square-urban-living.avif",
+    "image": "/assets/gujarat/vadodara-laxmi-vilas-2.jpg",
     "images": [
-      "/assets/selection/urbanliving/square-urban-living.avif",
-      "/assets/selection/urbanliving/urban-living-stats-1_converted.avif",
-      "/assets/selection/urbanliving/urban-living-stats-2_converted.avif",
-      "/assets/selection/urbanliving/urban-living-stats-3_converted.avif"
+      "/assets/gujarat/vadodara-laxmi-vilas-2.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-1.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-2.jpg",
+      "/assets/gujarat/central-cambay-resort-1.jpg"
     ],
     "amenities": [
       "Gated Security",
@@ -1183,12 +1183,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 440000,
     "bedrooms": 5,
     "maxGuests": 12,
-    "image": "/assets/selection/urbanliving/urban-living-stats-1_converted.avif",
+    "image": "/assets/gujarat/central-ahmedabad-riverfront-1.jpg",
     "images": [
-      "/assets/selection/urbanliving/urban-living-stats-1_converted.avif",
-      "/assets/selection/urbanliving/urban-living-stats-2_converted.avif",
-      "/assets/selection/urbanliving/urban-living-stats-3_converted.avif",
-      "/assets/selection/urbanliving/urban-living-third-intro_converted.avif"
+      "/assets/gujarat/central-ahmedabad-riverfront-1.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-2.jpg",
+      "/assets/gujarat/central-cambay-resort-1.jpg",
+      "/assets/gujarat/central-cambay-resort-2.jpg"
     ],
     "amenities": [
       "Gated Security",
@@ -1210,12 +1210,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 370000,
     "bedrooms": 3,
     "maxGuests": 6,
-    "image": "/assets/selection/urbanliving/square-urban-living.avif",
+    "image": "/assets/gujarat/central-cambay-resort-2.jpg",
     "images": [
-      "/assets/selection/urbanliving/square-urban-living.avif",
-      "/assets/selection/urbanliving/urban-living-stats-1_converted.avif",
-      "/assets/selection/urbanliving/urban-living-stats-2_converted.avif",
-      "/assets/selection/urbanliving/urban-living-stats-3_converted.avif"
+      "/assets/gujarat/central-cambay-resort-2.jpg",
+      "/assets/gujarat/vadodara-laxmi-vilas-1.jpg",
+      "/assets/gujarat/vadodara-laxmi-vilas-2.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-1.jpg"
     ],
     "amenities": [
       "Royal Courtyard",
@@ -1237,12 +1237,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 440000,
     "bedrooms": 4,
     "maxGuests": 9,
-    "image": "/assets/selection/urbanliving/urban-living-stats-1_converted.avif",
+    "image": "/assets/gujarat/vadodara-laxmi-vilas-1.jpg",
     "images": [
-      "/assets/selection/urbanliving/urban-living-stats-1_converted.avif",
-      "/assets/selection/urbanliving/urban-living-stats-2_converted.avif",
-      "/assets/selection/urbanliving/urban-living-stats-3_converted.avif",
-      "/assets/selection/urbanliving/urban-living-third-intro_converted.avif"
+      "/assets/gujarat/vadodara-laxmi-vilas-1.jpg",
+      "/assets/gujarat/vadodara-laxmi-vilas-2.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-1.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-2.jpg"
     ],
     "amenities": [
       "Royal Courtyard",
@@ -1264,12 +1264,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 510000,
     "bedrooms": 5,
     "maxGuests": 12,
-    "image": "/assets/selection/urbanliving/urban-living-stats-2_converted.avif",
+    "image": "/assets/gujarat/vadodara-laxmi-vilas-2.jpg",
     "images": [
-      "/assets/selection/urbanliving/urban-living-stats-2_converted.avif",
-      "/assets/selection/urbanliving/urban-living-stats-3_converted.avif",
-      "/assets/selection/urbanliving/urban-living-third-intro_converted.avif",
-      "/assets/selection/urbanliving/square-urban-living.avif"
+      "/assets/gujarat/vadodara-laxmi-vilas-2.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-1.jpg",
+      "/assets/gujarat/central-ahmedabad-riverfront-2.jpg",
+      "/assets/gujarat/central-cambay-resort-1.jpg"
     ],
     "amenities": [
       "Royal Courtyard",
@@ -1291,12 +1291,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 360000,
     "bedrooms": 3,
     "maxGuests": 6,
-    "image": "/assets/rare-gems-card-cover.avif",
+    "image": "/assets/gujarat/kutch-rann-utsav-1.jpg",
     "images": [
-      "/assets/rare-gems-card-cover.avif",
-      "/assets/selection/raregems/limited-edition-brand-4k.jpg",
-      "/assets/selection/raregems/rare-gem-stats-2_converted.avif",
-      "/assets/selection/raregems/limited-edition-skyline-4k.jpg"
+      "/assets/gujarat/kutch-rann-utsav-1.jpg",
+      "/assets/gujarat/kutch-rann-utsav-2.jpg",
+      "/assets/gujarat/kutch-vijay-vilas-palace.jpg",
+      "/assets/gujarat/north-balaram-palace.jpg"
     ],
     "amenities": [
       "Private Pool",
@@ -1319,12 +1319,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 430000,
     "bedrooms": 4,
     "maxGuests": 9,
-    "image": "/assets/selection/raregems/limited-edition-brand-4k.jpg",
+    "image": "/assets/gujarat/kutch-rann-utsav-2.jpg",
     "images": [
-      "/assets/selection/raregems/limited-edition-brand-4k.jpg",
-      "/assets/selection/raregems/rare-gem-stats-2_converted.avif",
-      "/assets/selection/raregems/limited-edition-skyline-4k.jpg",
-      "/assets/selection/raregems/limited-edition-lifestyle-4k.jpg"
+      "/assets/gujarat/kutch-rann-utsav-2.jpg",
+      "/assets/gujarat/kutch-vijay-vilas-palace.jpg",
+      "/assets/gujarat/north-balaram-palace.jpg",
+      "/assets/gujarat/kutch-rann-resort.jpg"
     ],
     "amenities": [
       "Private Pool",
@@ -1347,12 +1347,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 500000,
     "bedrooms": 5,
     "maxGuests": 12,
-    "image": "/assets/selection/raregems/rare-gem-stats-2_converted.avif",
+    "image": "/assets/gujarat/kutch-vijay-vilas-palace.jpg",
     "images": [
-      "/assets/selection/raregems/rare-gem-stats-2_converted.avif",
-      "/assets/selection/raregems/limited-edition-skyline-4k.jpg",
-      "/assets/selection/raregems/limited-edition-lifestyle-4k.jpg",
-      "/assets/rare-gems-card-cover.avif"
+      "/assets/gujarat/kutch-vijay-vilas-palace.jpg",
+      "/assets/gujarat/north-balaram-palace.jpg",
+      "/assets/gujarat/kutch-rann-resort.jpg",
+      "/assets/gujarat/kutch-white-rann-tents.jpg"
     ],
     "amenities": [
       "Private Pool",
@@ -1375,12 +1375,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 300000,
     "bedrooms": 3,
     "maxGuests": 6,
-    "image": "/assets/selection/raregems/limited-edition-brand-4k.jpg",
+    "image": "/assets/gujarat/kutch-rann-resort.jpg",
     "images": [
-      "/assets/selection/raregems/limited-edition-brand-4k.jpg",
-      "/assets/selection/raregems/rare-gem-stats-2_converted.avif",
-      "/assets/selection/raregems/limited-edition-skyline-4k.jpg",
-      "/assets/selection/raregems/limited-edition-lifestyle-4k.jpg"
+      "/assets/gujarat/kutch-rann-resort.jpg",
+      "/assets/gujarat/kutch-white-rann-tents.jpg",
+      "/assets/gujarat/kutch-rann-utsav-1.jpg",
+      "/assets/gujarat/kutch-rann-utsav-2.jpg"
     ],
     "amenities": [
       "Private Lawn",
@@ -1402,12 +1402,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 370000,
     "bedrooms": 4,
     "maxGuests": 9,
-    "image": "/assets/selection/raregems/rare-gem-stats-2_converted.avif",
+    "image": "/assets/gujarat/kutch-white-rann-tents.jpg",
     "images": [
-      "/assets/selection/raregems/rare-gem-stats-2_converted.avif",
-      "/assets/selection/raregems/limited-edition-skyline-4k.jpg",
-      "/assets/selection/raregems/limited-edition-lifestyle-4k.jpg",
-      "/assets/rare-gems-card-cover.avif"
+      "/assets/gujarat/kutch-white-rann-tents.jpg",
+      "/assets/gujarat/kutch-rann-utsav-1.jpg",
+      "/assets/gujarat/kutch-rann-utsav-2.jpg",
+      "/assets/gujarat/kutch-vijay-vilas-palace.jpg"
     ],
     "amenities": [
       "Private Lawn",
@@ -1429,12 +1429,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 440000,
     "bedrooms": 5,
     "maxGuests": 12,
-    "image": "/assets/selection/raregems/limited-edition-skyline-4k.jpg",
+    "image": "/assets/gujarat/kutch-rann-utsav-1.jpg",
     "images": [
-      "/assets/selection/raregems/limited-edition-skyline-4k.jpg",
-      "/assets/selection/raregems/limited-edition-lifestyle-4k.jpg",
-      "/assets/rare-gems-card-cover.avif",
-      "/assets/selection/raregems/limited-edition-brand-4k.jpg"
+      "/assets/gujarat/kutch-rann-utsav-1.jpg",
+      "/assets/gujarat/kutch-rann-utsav-2.jpg",
+      "/assets/gujarat/kutch-vijay-vilas-palace.jpg",
+      "/assets/gujarat/north-balaram-palace.jpg"
     ],
     "amenities": [
       "Private Lawn",
@@ -1456,12 +1456,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 400000,
     "bedrooms": 3,
     "maxGuests": 6,
-    "image": "/assets/selection/raregems/rare-gem-stats-2_converted.avif",
+    "image": "/assets/gujarat/kutch-rann-resort.jpg",
     "images": [
-      "/assets/selection/raregems/rare-gem-stats-2_converted.avif",
-      "/assets/selection/raregems/limited-edition-skyline-4k.jpg",
-      "/assets/selection/raregems/limited-edition-lifestyle-4k.jpg",
-      "/assets/rare-gems-card-cover.avif"
+      "/assets/gujarat/kutch-rann-resort.jpg",
+      "/assets/gujarat/kutch-white-rann-tents.jpg",
+      "/assets/gujarat/kutch-rann-utsav-1.jpg",
+      "/assets/gujarat/kutch-rann-utsav-2.jpg"
     ],
     "amenities": [
       "Scenic View Deck",
@@ -1483,12 +1483,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 470000,
     "bedrooms": 4,
     "maxGuests": 9,
-    "image": "/assets/selection/raregems/limited-edition-skyline-4k.jpg",
+    "image": "/assets/gujarat/kutch-white-rann-tents.jpg",
     "images": [
-      "/assets/selection/raregems/limited-edition-skyline-4k.jpg",
-      "/assets/selection/raregems/limited-edition-lifestyle-4k.jpg",
-      "/assets/rare-gems-card-cover.avif",
-      "/assets/selection/raregems/limited-edition-brand-4k.jpg"
+      "/assets/gujarat/kutch-white-rann-tents.jpg",
+      "/assets/gujarat/kutch-rann-utsav-1.jpg",
+      "/assets/gujarat/kutch-rann-utsav-2.jpg",
+      "/assets/gujarat/kutch-vijay-vilas-palace.jpg"
     ],
     "amenities": [
       "Scenic View Deck",
@@ -1510,12 +1510,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 540000,
     "bedrooms": 5,
     "maxGuests": 12,
-    "image": "/assets/selection/raregems/limited-edition-lifestyle-4k.jpg",
+    "image": "/assets/gujarat/kutch-rann-utsav-1.jpg",
     "images": [
-      "/assets/selection/raregems/limited-edition-lifestyle-4k.jpg",
-      "/assets/rare-gems-card-cover.avif",
-      "/assets/selection/raregems/limited-edition-brand-4k.jpg",
-      "/assets/selection/raregems/rare-gem-stats-2_converted.avif"
+      "/assets/gujarat/kutch-rann-utsav-1.jpg",
+      "/assets/gujarat/kutch-rann-utsav-2.jpg",
+      "/assets/gujarat/kutch-vijay-vilas-palace.jpg",
+      "/assets/gujarat/north-balaram-palace.jpg"
     ],
     "amenities": [
       "Scenic View Deck",
@@ -1537,12 +1537,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 310000,
     "bedrooms": 3,
     "maxGuests": 6,
-    "image": "/assets/selection/raregems/limited-edition-skyline-4k.jpg",
+    "image": "/assets/gujarat/kutch-white-rann-tents.jpg",
     "images": [
-      "/assets/selection/raregems/limited-edition-skyline-4k.jpg",
-      "/assets/selection/raregems/limited-edition-lifestyle-4k.jpg",
-      "/assets/rare-gems-card-cover.avif",
-      "/assets/selection/raregems/limited-edition-brand-4k.jpg"
+      "/assets/gujarat/kutch-white-rann-tents.jpg",
+      "/assets/gujarat/kutch-rann-utsav-1.jpg",
+      "/assets/gujarat/kutch-rann-utsav-2.jpg",
+      "/assets/gujarat/kutch-vijay-vilas-palace.jpg"
     ],
     "amenities": [
       "Gated Security",
@@ -1564,12 +1564,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 380000,
     "bedrooms": 4,
     "maxGuests": 9,
-    "image": "/assets/selection/raregems/limited-edition-lifestyle-4k.jpg",
+    "image": "/assets/gujarat/kutch-rann-utsav-1.jpg",
     "images": [
-      "/assets/selection/raregems/limited-edition-lifestyle-4k.jpg",
-      "/assets/rare-gems-card-cover.avif",
-      "/assets/selection/raregems/limited-edition-brand-4k.jpg",
-      "/assets/selection/raregems/rare-gem-stats-2_converted.avif"
+      "/assets/gujarat/kutch-rann-utsav-1.jpg",
+      "/assets/gujarat/kutch-rann-utsav-2.jpg",
+      "/assets/gujarat/kutch-vijay-vilas-palace.jpg",
+      "/assets/gujarat/north-balaram-palace.jpg"
     ],
     "amenities": [
       "Gated Security",
@@ -1591,12 +1591,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 450000,
     "bedrooms": 5,
     "maxGuests": 12,
-    "image": "/assets/rare-gems-card-cover.avif",
+    "image": "/assets/gujarat/kutch-rann-utsav-2.jpg",
     "images": [
-      "/assets/rare-gems-card-cover.avif",
-      "/assets/selection/raregems/limited-edition-brand-4k.jpg",
-      "/assets/selection/raregems/rare-gem-stats-2_converted.avif",
-      "/assets/selection/raregems/limited-edition-skyline-4k.jpg"
+      "/assets/gujarat/kutch-rann-utsav-2.jpg",
+      "/assets/gujarat/kutch-vijay-vilas-palace.jpg",
+      "/assets/gujarat/north-balaram-palace.jpg",
+      "/assets/gujarat/kutch-rann-resort.jpg"
     ],
     "amenities": [
       "Gated Security",
@@ -1618,12 +1618,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 380000,
     "bedrooms": 3,
     "maxGuests": 6,
-    "image": "/assets/selection/raregems/limited-edition-lifestyle-4k.jpg",
+    "image": "/assets/gujarat/kutch-rann-resort.jpg",
     "images": [
-      "/assets/selection/raregems/limited-edition-lifestyle-4k.jpg",
-      "/assets/rare-gems-card-cover.avif",
-      "/assets/selection/raregems/limited-edition-brand-4k.jpg",
-      "/assets/selection/raregems/rare-gem-stats-2_converted.avif"
+      "/assets/gujarat/kutch-rann-resort.jpg",
+      "/assets/gujarat/kutch-white-rann-tents.jpg",
+      "/assets/gujarat/kutch-rann-utsav-1.jpg",
+      "/assets/gujarat/kutch-rann-utsav-2.jpg"
     ],
     "amenities": [
       "Royal Courtyard",
@@ -1645,12 +1645,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 450000,
     "bedrooms": 4,
     "maxGuests": 9,
-    "image": "/assets/rare-gems-card-cover.avif",
+    "image": "/assets/gujarat/kutch-white-rann-tents.jpg",
     "images": [
-      "/assets/rare-gems-card-cover.avif",
-      "/assets/selection/raregems/limited-edition-brand-4k.jpg",
-      "/assets/selection/raregems/rare-gem-stats-2_converted.avif",
-      "/assets/selection/raregems/limited-edition-skyline-4k.jpg"
+      "/assets/gujarat/kutch-white-rann-tents.jpg",
+      "/assets/gujarat/kutch-rann-utsav-1.jpg",
+      "/assets/gujarat/kutch-rann-utsav-2.jpg",
+      "/assets/gujarat/kutch-vijay-vilas-palace.jpg"
     ],
     "amenities": [
       "Royal Courtyard",
@@ -1672,12 +1672,12 @@ export const RENTAL_PROPERTIES: RentalProperty[] = [
     "pricePerMonth": 520000,
     "bedrooms": 5,
     "maxGuests": 12,
-    "image": "/assets/selection/raregems/limited-edition-brand-4k.jpg",
+    "image": "/assets/gujarat/kutch-rann-utsav-1.jpg",
     "images": [
-      "/assets/selection/raregems/limited-edition-brand-4k.jpg",
-      "/assets/selection/raregems/rare-gem-stats-2_converted.avif",
-      "/assets/selection/raregems/limited-edition-skyline-4k.jpg",
-      "/assets/selection/raregems/limited-edition-lifestyle-4k.jpg"
+      "/assets/gujarat/kutch-rann-utsav-1.jpg",
+      "/assets/gujarat/kutch-rann-utsav-2.jpg",
+      "/assets/gujarat/kutch-vijay-vilas-palace.jpg",
+      "/assets/gujarat/north-balaram-palace.jpg"
     ],
     "amenities": [
       "Royal Courtyard",

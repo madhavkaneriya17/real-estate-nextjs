@@ -33,28 +33,28 @@ const CONFIG = {
 
 const PRELOADER_FRAMES = [
   {
-    src: "/assets/bythesea-card-cover.avif",
-    srcSet: "/assets/bythesea-card-cover-500w.avif 500w, /assets/bythesea-card-cover.avif 1024w",
+    src: "/assets/gujarat/saurashtra-diu-pool.jpg",
+    srcSet: "/assets/gujarat/saurashtra-diu-pool.jpg 500w, /assets/gujarat/saurashtra-diu-pool.jpg 1024w",
     alt: "Coastal beachfront property",
   },
   {
-    src: "/assets/evergreen-card-cover.avif",
-    srcSet: "/assets/evergreen-card-cover-500w.avif 500w, /assets/evergreen-card-cover.avif 1024w",
+    src: "/assets/gujarat/south-saputara-resort.jpg",
+    srcSet: "/assets/gujarat/south-saputara-resort.jpg 500w, /assets/gujarat/south-saputara-resort.jpg 1024w",
     alt: "Golf course resort oasis",
   },
   {
-    src: "/assets/urban-living-card-cover.avif",
-    srcSet: "/assets/urban-living-card-cover-500w.avif 500w, /assets/urban-living-card-cover.avif 1024w",
+    src: "/assets/gujarat/central-cambay-resort-1.jpg",
+    srcSet: "/assets/gujarat/central-cambay-resort-1.jpg 500w, /assets/gujarat/central-cambay-resort-1.jpg 1024w",
     alt: "City center terrace",
   },
   {
-    src: "/assets/rare-gems-card-cover.avif",
-    srcSet: "/assets/rare-gems-card-cover.avif 1024w",
+    src: "/assets/gujarat/kutch-rann-resort.jpg",
+    srcSet: "/assets/gujarat/kutch-rann-resort.jpg 1024w",
     alt: "Architectural luxury skyscraper tower",
   },
   {
-    src: "/assets/hero-load-visual.avif",
-    srcSet: "/assets/hero-load-visual-400w.avif 400w, /assets/hero-load-visual.avif 800w",
+    src: "/assets/gujarat/saurashtra-diu-pool.jpg",
+    srcSet: "/assets/gujarat/saurashtra-diu-pool.jpg 400w, /assets/gujarat/saurashtra-diu-pool.jpg 800w",
     alt: "Woman relaxing on scenic coastal balcony",
   },
 ];
@@ -339,7 +339,7 @@ export default function SitePreloader() {
         >
           {PRELOADER_FRAMES.map((frame, index) => (
             <div
-              key={frame.src}
+              key={`${frame.src}-${index}`}
               className={`site-preloader__frame ${
                 index === PRELOADER_FRAMES.length - 1 ? "site-preloader__frame--final" : ""
               }`}

@@ -1,0 +1,195 @@
+.dining-root {
+  min-height: 100vh;
+  background-color: #ffffff;
+  color: #1e2b48;
+  font-family: "Google Sans", Arial, Helvetica, sans-serif;
+}
+
+.dining-hero {
+  color: #ffffff;
+  padding: 0 0 64px;
+  transition: background-color 0.45s ease;
+}
+
+.dining-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: calc(4.5vw * min(1, calc(100svh / 950px)));
+  box-sizing: border-box;
+}
+
+.dining-nav-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: clamp(14px, 1.25vw, 18px);
+  font-weight: 500;
+  opacity: 0.9;
+  transition: opacity 0.2s ease;
+}
+
+.dining-nav-link:hover {
+  opacity: 1;
+}
+
+.dining-logo img {
+  width: clamp(150px, 13vw, 220px);
+  height: auto;
+  display: block;
+}
+
+.dining-hero-content {
+  padding: 0 5vw;
+  max-width: 1100px;
+}
+
+.dining-eyebrow {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: rgba(255, 255, 255, 0.72);
+  margin-bottom: 10px;
+}
+
+.dining-title {
+  margin: 0;
+  font-size: clamp(32px, 4.6vw, 60px);
+  font-weight: 500;
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+}
+
+.dining-subtitle {
+  margin: 14px 0 28px;
+  font-size: clamp(15px, 1.25vw, 18px);
+  color: rgba(255, 255, 255, 0.84);
+  line-height: 1.5;
+  max-width: 640px;
+}
+
+.dining-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.dining-tab {
+  padding: 10px 18px;
+  font-size: 13.5px;
+  font-weight: 500;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: transparent;
+  color: rgba(255, 255, 255, 0.85);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dining-tab.is-active,
+.dining-tab:hover {
+  background: #ffffff;
+  color: #111827;
+  border-color: #ffffff;
+}
+
+.dining-main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 60px 5vw 100px;
+}
+
+.dining-showcase {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 44px;
+  align-items: center;
+  margin-bottom: 72px;
+}
+
+.dining-showcase-media {
+  aspect-ratio: 16 / 11;
+  overflow: hidden;
+  background: #f3f4f6;
+}
+
+.dining-showcase-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.dining-dishes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0 24px;
+}
+
+.dining-dish-tag {
+  font-size: 12.5px;
+  padding: 6px 12px;
+  border: 1px solid rgba(0, 0, 0, 0.14);
+  background: #f8fafc;
+  color: #1f2937;
+}
+
+.dining-exp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-bottom: 72px;
+}
+
+.dining-exp-card {
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 28px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.dining-estimator {
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  padding: 36px;
+  background: #f8fafc;
+}
+
+.dining-est-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 18px;
+  margin: 22px 0;
+}
+
+.dining-est-field label {
+  display: block;
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #4b5563;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.dining-est-field select,
+.dining-est-field input {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid rgba(0, 0, 0, 0.18);
+  font-size: 14px;
+  font-family: inherit;
+  background: #ffffff;
+  color: #111827;
+  box-sizing: border-box;
+}
+
+@media (max-width: 900px) {
+  .dining-showcase {
+    grid-template-columns: 1fr;
+  }
+  .dining-exp-grid {
+    grid-template-columns: 1fr;
+  }
+}

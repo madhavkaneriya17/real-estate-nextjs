@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "BK-MX8YT2TQ",
+    "propertyId": "urb-far-2",
+    "propertyTitle": "Central Orchard Lawn Estate",
+    "regionName": "Central Gujarat",
+    "typeName": "Garden & Lawn Farmhouse",
+    "customerName": "Madhav Kaneriya",
+    "customerPhone": "1111111111",
+    "customerEmail": "wd28.department@gmail.com",
+    "guests": 4,
+    "durationType": "days",
+    "durationCount": 2,
+    "checkInDate": "2026-12-06",
+    "totalAmount": 36000,
+    "notes": "",
+    "status": "pending",
+    "createdAt": "2026-12-04T12:33:40.238Z"
+  }
+]

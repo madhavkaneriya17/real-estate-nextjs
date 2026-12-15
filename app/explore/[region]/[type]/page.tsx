@@ -1,8 +1,9 @@
 "use client";
 
-import React, { useState, useMemo } from "react";
+import React, { useState, useMemo, useEffect, useRef } from "react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
+import { initReferenceEditorialAnimations } from "@/lib/reference-animations";
 import {
   RENTAL_PROPERTIES,
   REGION_META,
@@ -123,6 +124,7 @@ function PropertyCard({
 
 export default function ExplorePropertiesPage() {
   const params = useParams<{ region: string; type: string }>();
+  const rootRef = useRef<HTMLDivElement>(null);
   const regionSlug = params?.region || "coastal-haven";
   const typeSlug = params?.type || "swimming-pool";
 
@@ -138,6 +140,11 @@ export default function ExplorePropertiesPage() {
   }, [regionSlug, typeSlug]);
 
   const [selectedProperty, setSelectedProperty] = useState<RentalProperty | null>(null);
+
+  useEffect(() => {
+    if (!rootRef.current) return;
+    return initReferenceEditorialAnimations(rootRef.current);
+  }, []);
   const [activeImageIdx, setActiveImageIdx] = useState<number>(0);
   const [durationType, setDurationType] = useState<"days" | "months">("days");
   const [durationCount, setDurationCount] = useState<number>(2);
@@ -190,6 +197,19 @@ export default function ExplorePropertiesPage() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const sp = new URLSearchParams(window.location.search);
+    const hotelParam = sp.get("hotel");
+    if (hotelParam && properties.length > 0) {
+      const q = hotelParam.trim().toLowerCase();
+      const matched =
+        properties.find((p) => p.title.toLowerCase().includes(q) || q.includes(p.title.toLowerCase())) ||
+        properties[0];
+      openPropertyDetail(matched);
+    }
+  }, [properties]);
+
   const handleBookSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!selectedProperty) return;
@@ -234,6 +254,7 @@ export default function ExplorePropertiesPage() {
 
   return (
     <div
+      ref={rootRef}
       className="explore-root"
       style={
         {
@@ -385,14 +406,36 @@ export default function ExplorePropertiesPage() {
                         <strong>Total Amount:</strong> ₹{totalAmount.toLocaleString("en-IN")}
                       </div>
                     </div>
-                    <button
-                      type="button"
+                    <Link
+                      href={`/dining?bookingId=${encodeURIComponent(confirmedId)}&region=${encodeURIComponent(regionSlug)}`}
                       className="explore-book-btn"
-                      style={{ width: "100%" }}
-                      onClick={() => setSelectedProperty(null)}
+                      style={{
+                        display: "block",
+                        width: "100%",
+                        textAlign: "center",
+                        textDecoration: "none",
+                        marginBottom: "10px",
+                        boxSizing: "border-box",
+                      }}
                     >
-                      Explore More Properties
-                    </button>
+                      Add Food / Dining &amp; Kitchen Saman →
+                    </Link>
+                    <Link
+                      href={`/my-bookings?id=${encodeURIComponent(confirmedId)}`}
+                      className="explore-book-btn"
+                      style={{
+                        display: "block",
+                        width: "100%",
+                        textAlign: "center",
+                        textDecoration: "none",
+                        background: "transparent",
+                        color: regionInfo.bg,
+                        border: `1px solid ${regionInfo.bg}`,
+                        boxSizing: "border-box",
+                      }}
+                    >
+                      Skip &amp; Track Live Status →
+                    </Link>
                   </div>
                 ) : (
                   <form onSubmit={handleBookSubmit}>

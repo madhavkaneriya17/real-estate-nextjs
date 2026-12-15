@@ -27,7 +27,7 @@ const GUJARAT_REGIONS: RegionMapConfig[] = [
     cities: "Bhuj • Dhordo • Mandvi • Palanpur • Gandhinagar",
     color: "#2B2622",
     zonePath: "M 140,140 L 660,140 L 660,295 Q 520,285 430,305 Q 365,335 320,348 L 140,348 Z",
-    image: "/assets/rare-gems-card-cover.avif",
+    image: "/assets/gujarat/kutch-rann-resort.jpg",
     route: "/limited-edition",
     pins: [
       { x: 245, y: 300, label: "Bhuj" },
@@ -41,7 +41,7 @@ const GUJARAT_REGIONS: RegionMapConfig[] = [
     cities: "Diu • Somnath • Dwarka • Sasan Gir • Rajkot",
     color: "#1E2B48",
     zonePath: "M 140,348 L 320,348 Q 395,342 430,355 Q 455,395 452,475 L 430,565 L 140,565 Z",
-    image: "/assets/selection/bythesea/coastal-luxury-pool-view.avif",
+    image: "/assets/gujarat/saurashtra-diu-pool.jpg",
     route: "/coastal-haven",
     pins: [
       { x: 310, y: 405, label: "Rajkot" },
@@ -55,7 +55,7 @@ const GUJARAT_REGIONS: RegionMapConfig[] = [
     cities: "Ahmedabad • Vadodara • Anand • Sanand",
     color: "#2D1C2D",
     zonePath: "M 320,348 Q 365,335 430,305 Q 520,285 660,295 L 660,415 Q 545,425 452,410 Q 455,395 430,355 Q 395,342 320,348 Z",
-    image: "/assets/selection/urbanliving/urban-living-stats-1_converted.avif",
+    image: "/assets/gujarat/central-cambay-resort-1.jpg",
     route: "/urban-luxe",
     pins: [
       { x: 470, y: 325, label: "Ahmedabad" },
@@ -69,7 +69,7 @@ const GUJARAT_REGIONS: RegionMapConfig[] = [
     cities: "Surat • Saputara • Valsad • Daman • Dang",
     color: "#36614D",
     zonePath: "M 452,410 Q 545,425 660,415 L 660,660 L 452,660 Z",
-    image: "/assets/serene-greens(3).avif",
+    image: "/assets/gujarat/south-saputara-resort.jpg",
     route: "/serene-greens",
     pins: [
       { x: 505, y: 480, label: "Surat" },
@@ -113,7 +113,15 @@ export default function GujaratMapExplorer() {
   }, [activeRegion.slug]);
 
   return (
-    <div className="gmap-root" style={{ backgroundColor: activeRegion.color }}>
+    <div
+      className="gmap-root"
+      style={
+        {
+          backgroundColor: activeRegion.color,
+          "--region-color": activeRegion.color,
+        } as React.CSSProperties
+      }
+    >
       <header className="gmap-header">
         <Link href="/about" className="gmap-nav-link">
           About

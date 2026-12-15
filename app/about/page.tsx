@@ -13,6 +13,7 @@ import {
   initBackgroundParallax,
 } from "@/app/urban-luxe/urban-luxe-scripts";
 import { useSiteContent } from "@/lib/use-site-content";
+import { initReferenceEditorialAnimations } from "@/lib/reference-animations";
 import "./about.css";
 
 if (typeof window !== "undefined") {
@@ -135,9 +136,11 @@ export default function AboutPage() {
   useEffect(() => {
     const cleanup = initBackgroundParallax(containerRef.current || undefined);
     const cleanupValues = initWhyInvestParallax(containerRef.current || undefined);
+    const cleanupRefAnim = initReferenceEditorialAnimations(containerRef.current || undefined);
     return () => {
       if (cleanup) cleanup();
       if (cleanupValues) cleanupValues();
+      if (cleanupRefAnim) cleanupRefAnim();
     };
   }, []);
 
@@ -346,7 +349,7 @@ export default function AboutPage() {
           <section className="about-hero" aria-label="About Hero">
             <div className="about-hero__media" aria-hidden="true">
               <img
-                src="/assets/hero-load-visual.avif"
+                src="/assets/gujarat/saurashtra-diu-pool.jpg"
                 alt="Realevate About Hero"
                 fetchPriority="high"
               />
@@ -415,16 +418,17 @@ export default function AboutPage() {
                 <span className="about-hero__video-stack" aria-hidden="true">
                   <img
                     className="about-hero__video-media about-hero__video-media--preview"
-                    src="/assets/video-thumb.avif"
-                    alt="Realevate Vision Video"
+                    src="/assets/gujarat/saurashtra-diu-pool.jpg"
+                    alt="Gujarat Luxury Villas & Heritage Resorts Showcase"
                     decoding="async"
                   />
                   <video
                     ref={videoRef}
                     className="about-hero__video-media about-hero__video-media--full"
-                    src="/assets/short-realevate.mp4"
+                    src="/assets/short-realevate.mp4?v=2"
+                    poster="/assets/gujarat/saurashtra-diu-pool.jpg"
                     playsInline
-                    preload="none"
+                    preload="metadata"
                     muted={false}
                     loop
                     onEnded={handleVideoEnded}
@@ -459,7 +463,7 @@ export default function AboutPage() {
         {/* Quote */}
         <div className="category-quote">
           <figure className="category-quote__figure">
-            <img src="/assets/marble-about.avif" alt="Marble texture" loading="lazy" decoding="async" />
+            <img src="/assets/marble-about.avif" alt="Marble texture" loading="eager" decoding="async" />
           </figure>
           <h2 className="category-quote__text">
             &ldquo;We find the world&apos;s most distinctive projects for investment and wellbeing.&rdquo;
@@ -489,9 +493,9 @@ export default function AboutPage() {
           <article className="category-values__row">
             <figure className="category-values__figure">
               <img
-                src="/assets/strategic-location-converted.avif"
+                src="/assets/gujarat/vadodara-laxmi-vilas-1.jpg"
                 alt="Luxury coastal marina with yachts and palm trees"
-                loading="lazy"
+                loading="eager"
                 decoding="async"
               />
             </figure>
@@ -522,9 +526,9 @@ export default function AboutPage() {
             </div>
             <figure className="category-values__figure">
               <img
-                src="/assets/added-value-converted.avif"
+                src="/assets/gujarat/central-cambay-resort-1.jpg"
                 alt="Modern waterfront development at golden hour"
-                loading="lazy"
+                loading="eager"
                 decoding="async"
               />
             </figure>
@@ -533,9 +537,9 @@ export default function AboutPage() {
           <article className="category-values__row">
             <figure className="category-values__figure">
               <img
-                src="/assets/masterplan-development-converted.avif"
+                src="/assets/gujarat/south-saputara-resort.jpg"
                 alt="People enjoying outdoor dining by the sea"
-                loading="lazy"
+                loading="eager"
                 decoding="async"
               />
             </figure>
@@ -566,9 +570,9 @@ export default function AboutPage() {
             </div>
             <figure className="category-values__figure">
               <img
-                src="/assets/exceptional-management-converted.avif"
+                src="/assets/gujarat/north-balaram-palace.jpg"
                 alt="Clients toasting at an outdoor table overlooking a marina"
-                loading="lazy"
+                loading="eager"
                 decoding="async"
               />
             </figure>
@@ -589,9 +593,9 @@ export default function AboutPage() {
       <section className="background-image-parallax category-parallax about-parallax-section" aria-label="Seaside resort lifestyle">
         <div className="background-image-parallax-inner category-parallax__viewport about-parallax-viewport">
           <img
-            src="/assets/about-villa-bottom.avif"
+            src="/assets/gujarat/kutch-vijay-vilas-palace.jpg"
             alt="Villa lifestyle"
-            loading="lazy"
+            loading="eager"
           />
         </div>
       </section>
@@ -645,7 +649,7 @@ export default function AboutPage() {
           <div className="move-next-category-image">
             <div className="move-next-category-image-wrapper">
               <img
-                src="/assets/bythesea-card-cover.avif"
+                src="/assets/gujarat/saurashtra-diu-pool.jpg"
                 alt="Coastal Haven"
               />
               <div className="move-next-category-overlay" />

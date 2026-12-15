@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import path from "path";
 import { getJSONFromStorage, saveJSONToStorage } from "@/lib/storage-adapter";
+import { sendBookingNotificationEmail } from "@/lib/booking-emails";
 
 export const dynamic = "force-dynamic";
 
@@ -21,6 +22,7 @@ export interface BookingRecord {
   checkInDate: string;
   totalAmount: number;
   notes?: string;
+  cancelReason?: string;
   status?: "pending" | "confirmed" | "completed" | "cancelled";
   createdAt: string;
 }
@@ -86,6 +88,9 @@ export async function POST(request: NextRequest) {
       ...existing,
     ]);
 
+    // Paused until user requests re-enabling
+    // await sendBookingNotificationEmail("applied", newBooking);
+
     return NextResponse.json({
       success: true,
       booking: newBooking,
@@ -100,19 +105,63 @@ export async function POST(request: NextRequest) {
 export async function PATCH(request: NextRequest) {
   try {
     const body = await request.json();
-    const { id, status } = body;
+    const { id, status, cancelReason, diningNotes } = body;
 
-    if (!id || !["pending", "confirmed", "completed", "cancelled"].includes(status)) {
+    if (!id) {
+      return NextResponse.json({ error: "Booking id is required." }, { status: 400 });
+    }
+
+    const existing = await getJSONFromStorage<BookingRecord[]>("bookings", BOOKINGS_PATH, []);
+    const targetBooking = existing.find((b) => b.id === id);
+
+    // Allow attaching dining / grocery customizations to an existing booking
+    if (diningNotes !== undefined && !status) {
+      const updated = existing.map((b) =>
+        b.id === id
+          ? {
+              ...b,
+              notes: b.notes ? `${b.notes} | ${String(diningNotes).trim()}` : String(diningNotes).trim(),
+            }
+          : b
+      );
+      await saveJSONToStorage<BookingRecord[]>("bookings", BOOKINGS_PATH, updated);
+      return NextResponse.json({ success: true });
+    }
+
+    if (!["pending", "confirmed", "completed", "cancelled"].includes(status)) {
       return NextResponse.json(
         { error: "Valid booking id and status are required." },
         { status: 400 }
       );
     }
 
-    const existing = await getJSONFromStorage<BookingRecord[]>("bookings", BOOKINGS_PATH, []);
-    const updated = existing.map((b) => (b.id === id ? { ...b, status } : b));
+    if (status === "cancelled" && (!cancelReason || !String(cancelReason).trim())) {
+      return NextResponse.json(
+        { error: "Please provide a valid reason for cancelling this booking." },
+        { status: 400 }
+      );
+    }
+
+    const updated = existing.map((b) =>
+      b.id === id
+        ? {
+            ...b,
+            status,
+            ...(status === "cancelled" ? { cancelReason: String(cancelReason).trim() } : {}),
+          }
+        : b
+    );
 
     await saveJSONToStorage<BookingRecord[]>("bookings", BOOKINGS_PATH, updated);
+
+    // Paused until user requests re-enabling
+    // if (targetBooking && (status === "confirmed" || status === "cancelled" || status === "completed")) {
+    //   await sendBookingNotificationEmail(status, {
+    //     ...targetBooking,
+    //     ...(status === "cancelled" ? { cancelReason: String(cancelReason).trim() } : {}),
+    //   });
+    // }
+
     return NextResponse.json({ success: true });
   } catch (err: unknown) {
     const message = err instanceof Error ? err.message : "Failed to update booking";

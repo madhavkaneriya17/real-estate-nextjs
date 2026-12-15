@@ -14,6 +14,24 @@ export default function AdminLayout({
   const router = useRouter();
   const isLoginPage = pathname === "/admin/login";
   const [isAuthed, setIsAuthed] = useState<boolean | null>(() => (isLoginPage ? true : null));
+  const [pendingCount, setPendingCount] = useState<number>(0);
+
+  useEffect(() => {
+    if (isLoginPage || !isAuthed) return;
+    const loadPending = () => {
+      fetch("/api/bookings", { cache: "no-store" })
+        .then((r) => r.json())
+        .then((d) => {
+          const list = Array.isArray(d.bookings) ? d.bookings : [];
+          const count = list.filter((b: { status?: string }) => (b.status || "pending") === "pending").length;
+          setPendingCount(count);
+        })
+        .catch(() => {});
+    };
+    loadPending();
+    const interval = setInterval(loadPending, 20000);
+    return () => clearInterval(interval);
+  }, [isLoginPage, isAuthed, pathname]);
 
   useEffect(() => {
     if (isLoginPage) {
@@ -81,6 +99,7 @@ export default function AdminLayout({
   const navLinks = [
     { href: "/admin", label: "Dashboard", icon: "📊" },
     { href: "/admin/bookings", label: "Bookings", icon: "📅" },
+    { href: "/admin/deal-modal", label: "Deal Popup", icon: "🎁" },
     { href: "/admin/hero", label: "Homepage Content", icon: "🏠" },
     { href: "/admin/categories", label: "Category Pages (4)", icon: "🏛️" },
     { href: "/admin/selection", label: "Selection Cards", icon: "🗂️" },
@@ -117,6 +136,35 @@ export default function AdminLayout({
               >
                 <span>{item.icon}</span>
                 <span>{item.label}</span>
+                {item.href === "/admin/bookings" && pendingCount > 0 && (
+                  <span
+                    title={`${pendingCount} pending booking(s) need attention`}
+                    style={{
+                      marginLeft: "auto",
+                      display: "inline-flex",
+                      alignItems: "center",
+                      gap: "5px",
+                      background: "rgba(239, 68, 68, 0.2)",
+                      color: "#fca5a5",
+                      border: "1px solid rgba(239, 68, 68, 0.45)",
+                      borderRadius: "999px",
+                      padding: "2px 8px",
+                      fontSize: "11px",
+                      fontWeight: 700,
+                    }}
+                  >
+                    <span
+                      style={{
+                        width: "7px",
+                        height: "7px",
+                        borderRadius: "50%",
+                        backgroundColor: "#ef4444",
+                        boxShadow: "0 0 8px #ef4444",
+                      }}
+                    />
+                    {pendingCount}
+                  </span>
+                )}
               </Link>
             );
           })}

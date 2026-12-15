@@ -19,12 +19,13 @@ import {
   initSelectionCardsReveal,
   initNextCategoryScrollRedirect,
 } from "./serene-greens-scripts";
+import { initReferenceEditorialAnimations } from "@/lib/reference-animations";
 import { useInteractions } from "@/lib/interactions";
 
 // < ===  WHY INVEST SECTION: ASSETS & CONTENT (Page-Specific) === >
 const WHY_INVEST_ITEMS: WhyInvestItem[] = [
   {
-    imageSrc: "/assets/serene-greens(3).avif",
+    imageSrc: "/assets/gujarat/south-saputara-resort.jpg",
     imageAlt: "Luxury wellness resort living and pristine landscape",
     title: (
       <>
@@ -37,7 +38,7 @@ const WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: false,
   },
   {
-    imageSrc: "/assets/serene-greens(4).avif",
+    imageSrc: "/assets/gujarat/south-saputara-hills-1.jpg",
     imageAlt: "Master-planned evergreen community and lush greenery",
     title: (
       <>
@@ -50,7 +51,7 @@ const WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: true,
   },
   {
-    imageSrc: "/assets/serene-greens(5).avif",
+    imageSrc: "/assets/gujarat/south-saputara-hills-2.jpg",
     imageAlt: "Championship golf course with panoramic views",
     title: (
       <>
@@ -63,7 +64,7 @@ const WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: false,
   },
   {
-    imageSrc: "/assets/selection/evergreen/evergreen-stats-4_converted.avif",
+    imageSrc: "/assets/gujarat/south-kevadia-unity.jpg",
     imageAlt: "Family lifestyle in expansive green environments",
     title: (
       <>
@@ -76,7 +77,7 @@ const WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: true,
   },
   {
-    imageSrc: "/assets/selection/evergreen/square-evergreen.avif",
+    imageSrc: "/assets/gujarat/south-saputara-hills-1.jpg",
     imageAlt: "Wellbeing and resilient sanctuary living",
     title: (
       <>
@@ -99,7 +100,7 @@ const WHY_INVEST_QUOTE: WhyInvestQuote = {
 export default function SereneGreensPage() {
   const router = useRouter();
   const { content } = useSiteContent();
-  const { category } = useCategoryContent("serene-greens");
+  const { category, isLoading: isCategoryLoading } = useCategoryContent("serene-greens");
   const {
     isSelectionOpen,
     setIsSelectionOpen,
@@ -173,6 +174,11 @@ export default function SereneGreensPage() {
       if (cleanup) cleanup();
     };
   }, []);
+
+  useEffect(() => {
+    if (isCategoryLoading || !containerRef.current) return;
+    return initReferenceEditorialAnimations(containerRef.current);
+  }, [isCategoryLoading]);
 
   useEffect(() => {
     if (isOpeningFromDock) return;
@@ -354,7 +360,7 @@ export default function SereneGreensPage() {
               {/* === Hero Center Visual START === */}
               <div ref={visualRef} className="about-visual-wrapper">
                 <img
-                  src={category?.hero?.visual || "/assets/selection/evergreen/evergreen-big-image.avif"}
+                  src={category?.hero?.visual || "/assets/gujarat/south-saputara-resort.jpg"}
                   alt={category?.hero?.visualAlt || "Serene Greens Golf Resort and Forest Oasis"}
                   fetchPriority="high"
                   decoding="sync"
@@ -430,7 +436,7 @@ export default function SereneGreensPage() {
             <div className="page-blog-bottom">
               <figure className="blog-img">
                 <img
-                  src={category?.whyInvestQuote?.image || "/assets/selection/evergreen/square-evergreen.avif"}
+                  src={category?.whyInvestQuote?.image || "/assets/gujarat/south-saputara-hills-1.jpg"}
                   alt={category?.whyInvestQuote?.imageAlt || category?.name || "Serene Greens Oasis"}
                 />
               </figure>
@@ -450,7 +456,7 @@ export default function SereneGreensPage() {
           {/* === Background Parallax Section (1) START === */}
           <section className="background-image-parallax category-parallax">
             <div className="background-image-parallax-inner category-parallax__viewport">
-              <img src="/assets/serene-greens(2).avif" alt="Resort and forest destination" />
+              <img src="/assets/gujarat/south-saputara-hills-2.jpg" alt="Resort and forest destination" />
             </div>
           </section>
           {/* === Background Parallax Section (1) END === */}
@@ -460,22 +466,22 @@ export default function SereneGreensPage() {
             items={
               category?.whyInvestItems && category.whyInvestItems.length >= WHY_INVEST_ITEMS.length
                 ? category.whyInvestItems.map((item) => ({
-                    imageSrc: item.imageSrc,
-                    imageAlt: item.imageAlt || item.title,
-                    title: item.title,
-                    text: item.text,
-                    reverse: item.reverse,
-                    href: (item as { href?: string }).href,
-                  }))
+                  imageSrc: item.imageSrc,
+                  imageAlt: item.imageAlt || item.title,
+                  title: item.title,
+                  text: item.text,
+                  reverse: item.reverse,
+                  href: (item as { href?: string }).href,
+                }))
                 : WHY_INVEST_ITEMS
             }
             quote={
               category?.whyInvestQuote?.text
                 ? {
-                    text: category.whyInvestQuote.text,
-                    name: category.whyInvestQuote.name,
-                    source: category.whyInvestQuote.source,
-                  }
+                  text: category.whyInvestQuote.text,
+                  name: category.whyInvestQuote.name,
+                  source: category.whyInvestQuote.source,
+                }
                 : WHY_INVEST_QUOTE
             }
           />
@@ -484,7 +490,7 @@ export default function SereneGreensPage() {
           {/* === Background Parallax Section (2) START === */}
           <section className="background-image-parallax category-parallax">
             <div className="background-image-parallax-inner category-parallax__viewport">
-              <img src="/assets/serene-greens(1).avif" alt="Resort and forest lifestyle" />
+              <img src="/assets/gujarat/south-kevadia-unity.jpg" alt="Resort and forest lifestyle" />
             </div>
           </section>
           {/* === Background Parallax Section (2) END === */}
@@ -532,7 +538,7 @@ export default function SereneGreensPage() {
               <div className="move-next-category-image">
                 <div className="move-next-category-image-wrapper">
                   <img
-                    src="/assets/urban-living-card-cover.avif"
+                    src="/assets/gujarat/central-cambay-resort-1.jpg"
                     alt="Urban Luxe"
                   />
                   <div className="move-next-category-overlay" />

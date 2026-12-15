@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 import SmoothScrollProvider from "@/components/SmoothScrollProvider";
 import SitePreloader from "@/components/SitePreloader";
+import DealPromoModal from "@/components/DealPromoModal/DealPromoModal";
+import ScrollDragCursor from "@/components/ScrollDragCursor/ScrollDragCursor";
 
 export const metadata: Metadata = {
   title: "Realevate | Exceptional Real Estate Investments in Cyprus, Montenegro & Georgia",
@@ -38,7 +40,7 @@ export default function RootLayout({
         {/* Preload hero LCP image discovery */}
         <link
           rel="preload"
-          href="/assets/bythesea-card-cover-500w.avif"
+          href="/assets/gujarat/saurashtra-diu-pool.jpg"
           as="image"
           type="image/avif"
           fetchPriority="high"
@@ -46,7 +48,7 @@ export default function RootLayout({
         />
         <link
           rel="preload"
-          href="/assets/bythesea-card-cover.avif"
+          href="/assets/gujarat/saurashtra-diu-pool.jpg"
           as="image"
           type="image/avif"
           fetchPriority="high"
@@ -56,6 +58,8 @@ export default function RootLayout({
       <body>
         <SitePreloader />
         <SmoothScrollProvider />
+        <DealPromoModal />
+        <ScrollDragCursor />
         {children}
       </body>
     </html>

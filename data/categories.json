@@ -15,71 +15,71 @@
         "Saurashtra",
         "Saurashtra"
       ],
-      "visual": "/assets/bythesea-card-cover.avif",
+      "visual": "/assets/gujarat/saurashtra-diu-pool.jpg",
       "visualAlt": "Coastal Haven Luxury Waterfront Residences",
-      "tagline": "Prime Seafront Apartments & Private Villas with Direct Access to Sun-Drenched Beaches and World-Class Marinas",
-      "priceBadge": "STARTING FROM 280,000€"
+      "tagline": "Coastal infinity-pool villas, Gir forest sanctuaries & Arabian Sea retreats across Saurashtra",
+      "priceBadge": "STARTING FROM ₹12,500 / NIGHT"
     },
     "gallery": {
-      "label": "Coastal Haven",
-      "title": "Invest Where Tourism, Lifestyle & Growth Meet",
-      "description": "Live steps from shopping, fine dining, business hubs, and cultural attractions, combining everyday convenience with the comfort of modern city living.",
+      "label": "Saurashtra",
+      "title": "Diu, Somnath & Gir Sanctuaries",
+      "description": "From private pool villas along Nagoa Beach in Diu to lush mango-orchard farmhouses near Sasan Gir and cliffside sea-view stays in Dwarka.",
       "slides": [
         {
-          "src": "/assets/BTS-1.avif",
+          "src": "/assets/gujarat/saurashtra-diu-pool.jpg",
           "alt": "Luxury beachfront villa interior"
         },
         {
-          "src": "/assets/BTS-2.avif",
+          "src": "/assets/gujarat/saurashtra-somnath-resort.jpg",
           "alt": "Family enjoying coastal balcony"
         },
         {
-          "src": "/assets/BTS-3.avif",
+          "src": "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
           "alt": "Relaxing on seafront beach lounger"
         },
         {
-          "src": "/assets/BTS-4.avif",
+          "src": "/assets/gujarat/saurashtra-bhav-vilas-palace.jpg",
           "alt": "Scenic seaside architecture"
         },
         {
-          "src": "/assets/BTS-5.avif",
+          "src": "/assets/gujarat/saurashtra-porbandar-palace.jpg",
           "alt": "Sunlit ocean view terrace"
         },
         {
-          "src": "/assets/BTS-6.avif",
+          "src": "/assets/gujarat/saurashtra-somnath-coast.jpg",
           "alt": "Private infinity pool overlooking bay"
         },
         {
-          "src": "/assets/BTS-7.avif",
+          "src": "/assets/gujarat/saurashtra-gir-forest.jpg",
           "alt": "Coastal marina promenade"
         },
         {
-          "src": "/assets/BTS-8.avif",
+          "src": "/assets/gujarat/saurashtra-diu-pool.jpg",
           "alt": "Modern waterfront living room"
         },
         {
-          "src": "/assets/BTS-9.avif",
+          "src": "/assets/gujarat/saurashtra-somnath-resort.jpg",
           "alt": "Panoramic blue waters and coastline"
         },
         {
-          "src": "/assets/BTS-10.avif",
+          "src": "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
           "alt": "Sunset by coastal resort"
         },
         {
-          "src": "/assets/BTS-11.avif",
+          "src": "/assets/gujarat/saurashtra-bhav-vilas-palace.jpg",
           "alt": "Luxury bedroom facing the sea"
         }
       ]
     },
     "whyInvestQuote": {
-      "text": "Frontline waterfront real estate remains the gold standard of tangible wealth. Geographic scarcity guarantees value retention, while global lifestyle appeal delivers peerless liquidity in any market environment.",
-      "name": "Financial Times Wealth & Property",
-      "source": "/ International Waterfront Investments / 2025 Edition",
-      "image": "/assets/BTS-1.avif"
+      "text": "Saurashtra blends sacred heritage, untamed Gir wilderness, and serene Arabian Sea coastlines into one unforgettable luxury escape.",
+      "name": "PROPVISTA Gujarat",
+      "source": "/ Saurashtra Curated Stays",
+      "image": "/assets/gujarat/saurashtra-somnath-resort.jpg"
     },
     "whyInvestItems": [
       {
-        "imageSrc": "/assets/selection/bythesea/coastal-luxury-pool-view.avif",
+        "imageSrc": "/assets/gujarat/saurashtra-diu-pool.jpg",
         "imageAlt": "Private Swimming Pool",
         "title": "Private Swimming Pool",
         "text": "Handpicked coastal villas and private pool retreats across Diu, Somnath, and Dwarka for relaxing family getaways.",
@@ -87,7 +87,7 @@
         "href": "/explore/coastal-haven/swimming-pool"
       },
       {
-        "imageSrc": "/assets/women-montenegro.avif",
+        "imageSrc": "/assets/gujarat/saurashtra-somnath-resort.jpg",
         "imageAlt": "Garden & Lawn Farmhouse",
         "title": "Garden & Lawn Farmhouse",
         "text": "Expansive green farmhouses near Gir & Rajkot with private lawns, outdoor dining, and weekend event spaces.",
@@ -95,7 +95,7 @@
         "href": "/explore/coastal-haven/farmhouse"
       },
       {
-        "imageSrc": "/assets/selection/bythesea/luxury-hotel-resort.avif",
+        "imageSrc": "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
         "imageAlt": "Sea-View Coastal Stay",
         "title": "Sea-View Coastal Stay",
         "text": "Wake up to panoramic Arabian Sea views in curated beachfront residences with direct shore access.",
@@ -103,7 +103,7 @@
         "href": "/explore/coastal-haven/sea-view"
       },
       {
-        "imageSrc": "/assets/selection/bythesea/mediterranean-yachts-cove.avif",
+        "imageSrc": "/assets/gujarat/saurashtra-bhav-vilas-palace.jpg",
         "imageAlt": "Luxury City Villa",
         "title": "Luxury City Villa",
         "text": "Modern gated-community villas in Rajkot and Jamnagar with premium interiors and full-time concierge.",
@@ -111,7 +111,7 @@
         "href": "/explore/coastal-haven/city-villa"
       },
       {
-        "imageSrc": "/assets/selection/bythesea/luxury-coastal-villa-view.avif",
+        "imageSrc": "/assets/gujarat/saurashtra-porbandar-palace.jpg",
         "imageAlt": "Heritage & Boutique Stay",
         "title": "Heritage & Boutique Stay",
         "text": "Royal Kathiawadi heritage havelis and boutique retreats blending timeless architecture with modern comfort.",
@@ -126,8 +126,8 @@
       "Private Marina Living"
     ],
     "cta": {
-      "titleLine1": "Secure Your Waterfront",
-      "titleLine2": "Sanctuary Today",
+      "titleLine1": "Plan Your",
+      "titleLine2": "Saurashtra Escape",
       "buttonText": "Speak With Us",
       "buttonLink": "/contact"
     }
@@ -148,83 +148,83 @@
         "South Gujarat",
         "South Gujarat"
       ],
-      "visual": "/assets/selection/evergreen/evergreen-big-image.avif",
+      "visual": "/assets/gujarat/south-saputara-resort.jpg",
       "visualAlt": "Serene Greens Golf Resort and Forest Oasis",
-      "tagline": "Wellness real estate, Lifestyle properties, Golf resorts and Masterplanned communities",
-      "priceBadge": "STARTING FROM 150,000€"
+      "tagline": "Saputara misty hill resorts, Surat pool farmhouses & Dang forest retreats in South Gujarat",
+      "priceBadge": "STARTING FROM ₹12,000 / NIGHT"
     },
     "gallery": {
-      "label": "Serene Greens",
-      "title": "Immerse in Nature, Preserve Value",
-      "description": "Surrounded by championship fairways, ancient pine groves, and mountain panoramas for the ultimate tranquil lifestyle.",
+      "label": "South Gujarat",
+      "title": "Saputara, Surat & Dang Retreats",
+      "description": "Wake up to misty valley views in Saputara, unwind in private Dumas Road pool villas in Surat, or explore lush orchards in Valsad.",
       "slides": [
         {
-          "src": "/assets/selection/evergreen/slider/ever-1_converted.avif",
+          "src": "/assets/gujarat/south-saputara-resort.jpg",
           "alt": "Resort villas and green landscapes"
         },
         {
-          "src": "/assets/selection/evergreen/slider/ever-2_converted.avif",
+          "src": "/assets/gujarat/south-saputara-hills-1.jpg",
           "alt": "Modern architecture surrounded by forest"
         },
         {
-          "src": "/assets/selection/evergreen/slider/ever-3_converted.avif",
+          "src": "/assets/gujarat/south-saputara-hills-2.jpg",
           "alt": "Golf resort fairways and clubhouse"
         },
         {
-          "src": "/assets/selection/evergreen/slider/ever-4_converted.avif",
+          "src": "/assets/gujarat/south-kevadia-unity.jpg",
           "alt": "Luxury terrace overlooking verdant hills"
         },
         {
-          "src": "/assets/selection/evergreen/slider/ever-5_converted.avif",
+          "src": "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
           "alt": "Serene infinity pool immersed in nature"
         },
         {
-          "src": "/assets/selection/evergreen/slider/ever-6_converted.avif",
+          "src": "/assets/gujarat/north-balaram-palace.jpg",
           "alt": "Park promenade and garden pathways"
         },
         {
-          "src": "/assets/selection/evergreen/slider/ever-7_converted.avif",
+          "src": "/assets/gujarat/south-saputara-resort.jpg",
           "alt": "Sunlit living room with forest vistas"
         },
         {
-          "src": "/assets/selection/evergreen/slider/ever-8_converted.avif",
+          "src": "/assets/gujarat/south-saputara-hills-1.jpg",
           "alt": "Private retreat in secluded greenery"
         },
         {
-          "src": "/assets/selection/evergreen/slider/ever-9_converted.avif",
+          "src": "/assets/gujarat/south-saputara-hills-2.jpg",
           "alt": "Championship golf course fairway"
         },
         {
-          "src": "/assets/selection/evergreen/slider/ever-10_converted.avif",
+          "src": "/assets/gujarat/south-kevadia-unity.jpg",
           "alt": "Contemporary hillside residence"
         },
         {
-          "src": "/assets/selection/evergreen/slider/ever-11_converted.avif",
+          "src": "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
           "alt": "Sunset glow across mountain ranges"
         },
         {
-          "src": "/assets/selection/evergreen/slider/ever-12_converted.avif",
+          "src": "/assets/gujarat/north-balaram-palace.jpg",
           "alt": "Elegant outdoor lounge under tree canopy"
         },
         {
-          "src": "/assets/selection/evergreen/slider/ever-13_converted.avif",
+          "src": "/assets/gujarat/south-saputara-resort.jpg",
           "alt": "Panoramic green valley views"
         },
         {
-          "src": "/assets/selection/evergreen/slider/ever-14_converted.avif",
+          "src": "/assets/gujarat/south-saputara-hills-1.jpg",
           "alt": "Architectural villa among ancient pines"
         }
       ]
     },
     "whyInvestQuote": {
-      "text": "From branded wellness clubs to private dining spaces, community is the new currency in luxury real estate.",
-      "name": "Knight Frank",
-      "source": "/ Global Waterfront Report / 2019",
-      "image": "/assets/selection/evergreen/evergreen-big-image.avif"
+      "text": "South Gujarat offers lush monsoon hills, tranquil riverside estates, and vibrant Surti hospitality just hours from the city.",
+      "name": "PROPVISTA Gujarat",
+      "source": "/ South Gujarat Curated Stays",
+      "image": "/assets/gujarat/south-saputara-hills-1.jpg"
     },
     "whyInvestItems": [
       {
-        "imageSrc": "/assets/serene-greens(3).avif",
+        "imageSrc": "/assets/gujarat/south-saputara-resort.jpg",
         "imageAlt": "Private Swimming Pool",
         "title": "Private Swimming Pool",
         "text": "Exclusive pool villas and weekend resorts in Surat, Valsad, and Daman designed for private group stays.",
@@ -232,7 +232,7 @@
         "href": "/explore/serene-greens/swimming-pool"
       },
       {
-        "imageSrc": "/assets/serene-greens(4).avif",
+        "imageSrc": "/assets/gujarat/south-saputara-hills-1.jpg",
         "imageAlt": "Garden & Lawn Farmhouse",
         "title": "Garden & Lawn Farmhouse",
         "text": "Lush mango-orchard farmhouses and open-air lawns ideal for family gatherings and serene weekend escapes.",
@@ -240,7 +240,7 @@
         "href": "/explore/serene-greens/farmhouse"
       },
       {
-        "imageSrc": "/assets/serene-greens(5).avif",
+        "imageSrc": "/assets/gujarat/south-saputara-hills-2.jpg",
         "imageAlt": "Hill & Nature Retreat",
         "title": "Hill & Nature Retreat",
         "text": "Misty hilltop cottages and forest-edge sanctuaries in Saputara and Dang with breathtaking valley views.",
@@ -248,7 +248,7 @@
         "href": "/explore/serene-greens/sea-view"
       },
       {
-        "imageSrc": "/assets/selection/evergreen/evergreen-stats-4_converted.avif",
+        "imageSrc": "/assets/gujarat/south-kevadia-unity.jpg",
         "imageAlt": "Luxury City Villa",
         "title": "Luxury City Villa",
         "text": "Spacious designer bungalows and penthouses in Surat and Navsari with high-end amenities.",
@@ -256,7 +256,7 @@
         "href": "/explore/serene-greens/city-villa"
       },
       {
-        "imageSrc": "/assets/selection/evergreen/square-evergreen.avif",
+        "imageSrc": "/assets/gujarat/saurashtra-velavadar-lodge.jpg",
         "imageAlt": "Heritage & Boutique Stay",
         "title": "Heritage & Boutique Stay",
         "text": "Artisanal riverside estates and boutique eco-stays offering calm, privacy, and curated hospitality.",
@@ -271,8 +271,8 @@
       "Forest Oasis"
     ],
     "cta": {
-      "titleLine1": "Find Your Sanctuary in",
-      "titleLine2": "Serene Greens",
+      "titleLine1": "Plan Your",
+      "titleLine2": "South Gujarat Escape",
       "buttonText": "Speak With Us",
       "buttonLink": "/contact"
     }
@@ -293,67 +293,67 @@
         "Central Gujarat",
         "Central Gujarat"
       ],
-      "visual": "/assets/urban-living-card-cover.avif",
+      "visual": "/assets/gujarat/central-cambay-resort-1.jpg",
       "visualAlt": "Urban Luxe Metropolitan Luxury Living",
-      "tagline": "Apartments & Hotel residences near the city center, downtown and touristic areas",
-      "priceBadge": "STARTING FROM 350,000€"
+      "tagline": "Designer pool villas, Sabarmati riverfront penthouses & heritage havelis in Ahmedabad & Vadodara",
+      "priceBadge": "STARTING FROM ₹13,500 / NIGHT"
     },
     "gallery": {
-      "label": "Urban Luxe",
-      "title": "Invest Where City Living, Culture & Growth Meet",
-      "description": "Live steps from shopping, fine dining, business hubs, and cultural attractions, combining everyday convenience with the comfort of modern city living.",
+      "label": "Central Gujarat",
+      "title": "Ahmedabad & Vadodara Luxury",
+      "description": "Experience ultra-modern villas off Sindhu Bhavan Road, weekend farmhouses near Nalsarovar, and royal heritage stays in Vadodara.",
       "slides": [
         {
-          "src": "/assets/selection/urbanliving/slider/urban-1_converted.avif",
+          "src": "/assets/gujarat/central-cambay-resort-1.jpg",
           "alt": "Modern urban high-rise residence"
         },
         {
-          "src": "/assets/selection/urbanliving/slider/urban-2_converted.avif",
+          "src": "/assets/gujarat/central-cambay-resort-2.jpg",
           "alt": "City center luxury apartment interior"
         },
         {
-          "src": "/assets/selection/urbanliving/slider/urban-3_converted.avif",
+          "src": "/assets/gujarat/vadodara-laxmi-vilas-1.jpg",
           "alt": "Vibrant downtown promenade and cafes"
         },
         {
-          "src": "/assets/selection/urbanliving/slider/urban-4_converted.avif",
+          "src": "/assets/gujarat/vadodara-laxmi-vilas-2.jpg",
           "alt": "Elegant rooftop terrace with skyline views"
         },
         {
-          "src": "/assets/selection/urbanliving/slider/urban-5_converted.avif",
+          "src": "/assets/gujarat/central-ahmedabad-riverfront-1.jpg",
           "alt": "Contemporary living room in the city"
         },
         {
-          "src": "/assets/selection/urbanliving/slider/urban-6_converted.avif",
+          "src": "/assets/gujarat/central-ahmedabad-riverfront-2.jpg",
           "alt": "Architectural metropolitan development"
         },
         {
-          "src": "/assets/selection/urbanliving/slider/urban-7_converted.avif",
+          "src": "/assets/gujarat/central-cambay-resort-1.jpg",
           "alt": "Historic stone architecture and cobblestone streets"
         },
         {
-          "src": "/assets/selection/urbanliving/slider/urban-8_converted.avif",
+          "src": "/assets/gujarat/central-cambay-resort-2.jpg",
           "alt": "Sophisticated boutique residence"
         },
         {
-          "src": "/assets/selection/urbanliving/slider/urban-9_converted.avif",
+          "src": "/assets/gujarat/vadodara-laxmi-vilas-1.jpg",
           "alt": "City lights and evening urban ambiance"
         },
         {
-          "src": "/assets/selection/urbanliving/slider/urban-10_converted.avif",
+          "src": "/assets/gujarat/vadodara-laxmi-vilas-2.jpg",
           "alt": "Prime downtown lifestyle location"
         }
       ]
     },
     "whyInvestQuote": {
-      "text": "Vibrant centers are places where people can live, work, shop, dine, play, rest, and learn.",
-      "name": "Urban Land Institute",
-      "source": "/ Making Downtowns What They Used to Be / 2015",
-      "image": "/assets/urban-living-card-cover.avif"
+      "text": "Central Gujarat pairs world-class urban architecture with timeless Gujarati heritage and effortless connectivity.",
+      "name": "PROPVISTA Gujarat",
+      "source": "/ Central Gujarat Curated Stays",
+      "image": "/assets/gujarat/central-cambay-resort-2.jpg"
     },
     "whyInvestItems": [
       {
-        "imageSrc": "/assets/selection/urbanliving/urban-living-stats-1_converted.avif",
+        "imageSrc": "/assets/gujarat/central-cambay-resort-1.jpg",
         "imageAlt": "Private Swimming Pool",
         "title": "Private Swimming Pool",
         "text": "Designer pool villas on SG Highway, Sindhu Bhavan, and Vadodara outskirts for luxury staycations.",
@@ -361,7 +361,7 @@
         "href": "/explore/urban-luxe/swimming-pool"
       },
       {
-        "imageSrc": "/assets/selection/urbanliving/urban-living-stats-2_converted.avif",
+        "imageSrc": "/assets/gujarat/central-cambay-resort-2.jpg",
         "imageAlt": "Garden & Lawn Farmhouse",
         "title": "Garden & Lawn Farmhouse",
         "text": "Expansive weekend farmhouses around Ahmedabad and Anand with landscaped gardens and indoor games.",
@@ -369,7 +369,7 @@
         "href": "/explore/urban-luxe/farmhouse"
       },
       {
-        "imageSrc": "/assets/selection/urbanliving/urban-living-stats-3_converted.avif",
+        "imageSrc": "/assets/gujarat/vadodara-laxmi-vilas-1.jpg",
         "imageAlt": "Riverfront & Lake Stay",
         "title": "Riverfront & Lake Stay",
         "text": "Scenic waterfront residences and serene lake-view retreats offering peaceful escapes near the city.",
@@ -377,7 +377,7 @@
         "href": "/explore/urban-luxe/sea-view"
       },
       {
-        "imageSrc": "/assets/selection/urbanliving/urban-living-third-intro_converted.avif",
+        "imageSrc": "/assets/gujarat/vadodara-laxmi-vilas-2.jpg",
         "imageAlt": "Luxury City Villa",
         "title": "Luxury City Villa",
         "text": "Ultra-modern penthouses and sky residences in prime Ahmedabad & Vadodara neighborhoods.",
@@ -385,7 +385,7 @@
         "href": "/explore/urban-luxe/city-villa"
       },
       {
-        "imageSrc": "/assets/selection/bythesea/coastal-luxury-pool-view.avif",
+        "imageSrc": "/assets/gujarat/central-ahmedabad-riverfront-1.jpg",
         "imageAlt": "Heritage & Boutique Stay",
         "title": "Heritage & Boutique Stay",
         "text": "Restored pol-inspired luxury homes and boutique heritage villas with authentic Gujarati charm.",
@@ -400,8 +400,8 @@
       "Downtown Living"
     ],
     "cta": {
-      "titleLine1": "Experience The Rhythm",
-      "titleLine2": "Of Urban Luxe",
+      "titleLine1": "Plan Your",
+      "titleLine2": "Central Gujarat Stay",
       "buttonText": "Speak With Us",
       "buttonLink": "/contact"
     }
@@ -420,67 +420,67 @@
         "North Gujarat & Kutch",
         "North Gujarat & Kutch"
       ],
-      "visual": "/assets/selection/raregems/limited-edition-hero-cover-4k.jpg",
+      "visual": "/assets/gujarat/kutch-rann-resort.jpg",
       "visualAlt": "Limited Edition Iconic Landmark Architecture",
-      "tagline": "Branded Residences, Landmark Buildings & One-of-a-Kind Architectural Masterpieces",
-      "priceBadge": "STARTING FROM 200,000€"
+      "tagline": "White Rann luxury tent resorts, Mandvi beach villas & royal Kutchi darbargadhs",
+      "priceBadge": "STARTING FROM ₹13,000 / NIGHT"
     },
     "gallery": {
-      "label": "Limited Edition",
-      "title": "Architectural Masterpieces For The Discerning Few",
-      "description": "Trophy real estate crafted by world-renowned architects, featuring signature branded finishes and unmatched exclusivity.",
+      "label": "North Gujarat & Kutch",
+      "title": "White Rann, Bhuj & Mandvi",
+      "description": "Stay in luxury desert tented suites at Dhordo White Rann, private plunge-pool villas in Mandvi, and royal heritage palaces in Bhuj.",
       "slides": [
         {
-          "src": "/assets/selection/raregems/slider/rare-1_converted.avif",
+          "src": "/assets/gujarat/kutch-rann-resort.jpg",
           "alt": "A unique-concept residence with distinctive architecture"
         },
         {
-          "src": "/assets/selection/raregems/slider/rare-2_converted.avif",
+          "src": "/assets/gujarat/kutch-white-rann-tents.jpg",
           "alt": "An exclusive one-of-a-kind property interior"
         },
         {
-          "src": "/assets/selection/raregems/slider/rare-3_converted.avif",
+          "src": "/assets/gujarat/kutch-rann-utsav-1.jpg",
           "alt": "A design-led home set in a rare location"
         },
         {
-          "src": "/assets/selection/raregems/slider/rare-4_converted.avif",
+          "src": "/assets/gujarat/kutch-rann-utsav-2.jpg",
           "alt": "A singular architectural statement residence"
         },
         {
-          "src": "/assets/selection/raregems/slider/rare-5_converted.avif",
+          "src": "/assets/gujarat/kutch-vijay-vilas-palace.jpg",
           "alt": "Iconic branded residences with panoramic views"
         },
         {
-          "src": "/assets/selection/raregems/slider/rare-6_converted.avif",
+          "src": "/assets/gujarat/north-balaram-palace.jpg",
           "alt": "Sculptural luxury development interior"
         },
         {
-          "src": "/assets/selection/raregems/slider/rare-7_converted.avif",
+          "src": "/assets/gujarat/kutch-rann-resort.jpg",
           "alt": "Landmark architectural silhouette at dusk"
         },
         {
-          "src": "/assets/selection/raregems/slider/rare-8_converted.avif",
+          "src": "/assets/gujarat/kutch-white-rann-tents.jpg",
           "alt": "Refined materials and bespoke craftsmanship"
         },
         {
-          "src": "/assets/selection/raregems/slider/rare-9_converted.avif",
+          "src": "/assets/gujarat/kutch-rann-utsav-1.jpg",
           "alt": "Exclusive cantilever terrace and private lounge"
         },
         {
-          "src": "/assets/selection/raregems/slider/rare-10_converted.avif",
+          "src": "/assets/gujarat/kutch-rann-utsav-2.jpg",
           "alt": "Trophy penthouse residence overlooking the horizon"
         }
       ]
     },
     "whyInvestQuote": {
-      "text": "Scarcity of visionary architecture turns real estate into collectible art, preserving wealth through multiple generations.",
-      "name": "Architectural Digest Collectibles",
-      "source": "/ Landmark Edition / 2025",
-      "image": "/assets/selection/raregems/square-rare-gems.avif"
+      "text": "From the shimmering White Rann of Kutch to the Aravalli foothills of Palanpur, North Gujarat & Kutch is pure magic.",
+      "name": "PROPVISTA Gujarat",
+      "source": "/ Kutch & North Gujarat Curated Stays",
+      "image": "/assets/gujarat/kutch-white-rann-tents.jpg"
     },
     "whyInvestItems": [
       {
-        "imageSrc": "/assets/rare-gems-card-cover.avif",
+        "imageSrc": "/assets/gujarat/kutch-rann-resort.jpg",
         "imageAlt": "Private Swimming Pool",
         "title": "Private Swimming Pool",
         "text": "Private plunge-pool desert villas and oasis retreats near Bhuj and Mandvi.",
@@ -488,7 +488,7 @@
         "href": "/explore/limited-edition/swimming-pool"
       },
       {
-        "imageSrc": "/assets/selection/raregems/limited-edition-brand-4k.jpg",
+        "imageSrc": "/assets/gujarat/kutch-white-rann-tents.jpg",
         "imageAlt": "Garden & Lawn Farmhouse",
         "title": "Garden & Lawn Farmhouse",
         "text": "Peaceful countryside farmhouses and courtyard estates in Mehsana, Palanpur, and Gandhinagar.",
@@ -496,7 +496,7 @@
         "href": "/explore/limited-edition/farmhouse"
       },
       {
-        "imageSrc": "/assets/selection/raregems/rare-gem-stats-2_converted.avif",
+        "imageSrc": "/assets/gujarat/kutch-rann-utsav-1.jpg",
         "imageAlt": "Desert & Coastal Stay",
         "title": "Desert & Coastal Stay",
         "text": "Luxury tented suites and coastal villas near the White Rann of Kutch and Mandvi Beach.",
@@ -504,7 +504,7 @@
         "href": "/explore/limited-edition/sea-view"
       },
       {
-        "imageSrc": "/assets/selection/raregems/limited-edition-skyline-4k.jpg",
+        "imageSrc": "/assets/gujarat/kutch-rann-utsav-2.jpg",
         "imageAlt": "Luxury City Villa",
         "title": "Luxury City Villa",
         "text": "Contemporary private villas with modern amenities and dedicated hospitality services.",
@@ -512,7 +512,7 @@
         "href": "/explore/limited-edition/city-villa"
       },
       {
-        "imageSrc": "/assets/selection/raregems/limited-edition-lifestyle-4k.jpg",
+        "imageSrc": "/assets/gujarat/kutch-vijay-vilas-palace.jpg",
         "imageAlt": "Heritage & Boutique Stay",
         "title": "Heritage & Boutique Stay",
         "text": "Royal Kutchi darbargadhs and heritage palaces offering an unforgettable regal stay.",
@@ -527,8 +527,8 @@
       "Rare Gems"
     ],
     "cta": {
-      "titleLine1": "Acquire A Rare Gem",
-      "titleLine2": "Limited Edition",
+      "titleLine1": "Plan Your",
+      "titleLine2": "Kutch & Rann Escape",
       "buttonText": "Speak With Us",
       "buttonLink": "/contact"
     }

@@ -291,9 +291,9 @@
 }
 
 .gmap-stay-pill:hover {
-  background: #111827;
+  background: var(--region-color, #111827);
   color: #ffffff;
-  border-color: #111827;
+  border-color: var(--region-color, #111827);
 }
 
 @media (max-width: 960px) {

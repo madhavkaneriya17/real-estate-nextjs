@@ -19,6 +19,7 @@ import {
   initSelectionCardsReveal,
   initNextCategoryScrollRedirect,
 } from "./limited-edition-scripts";
+import { initReferenceEditorialAnimations } from "@/lib/reference-animations";
 import { useInteractions } from "@/lib/interactions";
 
 // =========================================================================
@@ -26,7 +27,7 @@ import { useInteractions } from "@/lib/interactions";
 // =========================================================================
 const WHY_INVEST_ITEMS: WhyInvestItem[] = [
   {
-    imageSrc: "/assets/rare-gems-card-cover.avif",
+    imageSrc: "/assets/gujarat/kutch-rann-resort.jpg",
     imageAlt: "Iconic architectural trophy estate",
     title: (
       <>
@@ -38,8 +39,8 @@ const WHY_INVEST_ITEMS: WhyInvestItem[] = [
     text: "Unique concept properties command exponential valuation premiums as timeless trophies in a global wealth portfolio.",
     reverse: false,
   },
-  {
-    imageSrc: "/assets/selection/raregems/limited-edition-brand-4k.jpg",
+  {      
+    imageSrc: "/assets/gujarat/kutch-white-rann-tents.jpg",
     imageAlt: "Branded residences commanding global price premiums",
     title: (
       <>
@@ -52,7 +53,7 @@ const WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: true,
   },
   {
-    imageSrc: "/assets/selection/raregems/rare-gem-stats-2_converted.avif",
+    imageSrc: "/assets/gujarat/kutch-vijay-vilas-palace.jpg",
     imageAlt: "Elevated lifestyle with bespoke services and haute craftsmanship",
     title: (
       <>
@@ -65,7 +66,7 @@ const WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: false,
   },
   {
-    imageSrc: "/assets/selection/raregems/limited-edition-skyline-4k.jpg",
+    imageSrc: "/assets/gujarat/kutch-rann-utsav-1.jpg",
     imageAlt: "Iconic architectural landmark shaping city skyline",
     title: (
       <>
@@ -78,7 +79,7 @@ const WHY_INVEST_ITEMS: WhyInvestItem[] = [
     reverse: true,
   },
   {
-    imageSrc: "/assets/selection/raregems/limited-edition-lifestyle-4k.jpg",
+    imageSrc: "/assets/gujarat/north-balaram-palace.jpg",
     imageAlt: "Unmatched trophy asset exclusivity",
     title: (
       <>
@@ -101,7 +102,7 @@ const WHY_INVEST_QUOTE: WhyInvestQuote = {
 export default function LimitedEditionPage() {
   const router = useRouter();
   const { content } = useSiteContent();
-  const { category } = useCategoryContent("limited-edition");
+  const { category, isLoading: isCategoryLoading } = useCategoryContent("limited-edition");
   const {
     isSelectionOpen,
     setIsSelectionOpen,
@@ -176,6 +177,11 @@ export default function LimitedEditionPage() {
       if (cleanup) cleanup();
     };
   }, []);
+
+  useEffect(() => {
+    if (isCategoryLoading || !containerRef.current) return;
+    return initReferenceEditorialAnimations(containerRef.current);
+  }, [isCategoryLoading]);
 
   useEffect(() => {
     if (isOpeningFromDock) return;
@@ -356,7 +362,7 @@ export default function LimitedEditionPage() {
               {/* === Hero Center Visual START === */}
               <div ref={visualRef} className="about-visual-wrapper">
                 <img
-                  src={category?.hero?.visual || "/assets/selection/raregems/limited-edition-hero-cover-4k.jpg"}
+                  src={category?.hero?.visual || "/assets/gujarat/kutch-rann-resort.jpg"}
                   alt={category?.hero?.visualAlt || "Limited Edition Iconic Landmark Architecture"}
                   fetchPriority="high"
                   decoding="sync"
@@ -432,7 +438,7 @@ export default function LimitedEditionPage() {
             <div className="page-blog-bottom">
               <figure className="blog-img">
                 <img
-                  src={category?.whyInvestQuote?.image || "/assets/selection/raregems/square-rare-gems.avif"}
+                  src={category?.whyInvestQuote?.image || "/assets/gujarat/kutch-white-rann-tents.jpg"}
                   alt={category?.whyInvestQuote?.imageAlt || category?.name || "Limited Edition Landmark"}
                 />
               </figure>
@@ -452,7 +458,7 @@ export default function LimitedEditionPage() {
           {/* === Background Parallax Section (1) START === */}
           <section className="background-image-parallax category-parallax">
             <div className="background-image-parallax-inner category-parallax__viewport">
-              <img src="/assets/selection/raregems/limited-edition-parallax-1-4k.jpg" alt="Sculptural architectural landmark residence" />
+              <img src="/assets/gujarat/kutch-vijay-vilas-palace.jpg" alt="Sculptural architectural landmark residence" />
             </div>
           </section>
           {/* === Background Parallax Section (1) END === */}
@@ -486,7 +492,7 @@ export default function LimitedEditionPage() {
           {/* === Background Parallax Section (2) START === */}
           <section className="background-image-parallax category-parallax">
             <div className="background-image-parallax-inner category-parallax__viewport">
-              <img src="/assets/selection/raregems/rare-gems-third-intro_converted.avif" alt="One-of-a-kind design-led living" />
+              <img src="/assets/gujarat/kutch-rann-utsav-2.jpg" alt="One-of-a-kind design-led living" />
             </div>
           </section>
           {/* === Background Parallax Section (2) END === */}
@@ -534,7 +540,7 @@ export default function LimitedEditionPage() {
               <div className="move-next-category-image">
                 <div className="move-next-category-image-wrapper">
                   <img
-                    src="/assets/bythesea-card-cover.avif"
+                    src="/assets/gujarat/saurashtra-diu-pool.jpg"
                     alt="Coastal Haven"
                   />
                   <div className="move-next-category-overlay" />

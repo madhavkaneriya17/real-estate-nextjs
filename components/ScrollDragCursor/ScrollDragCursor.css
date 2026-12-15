@@ -1,0 +1,43 @@
+.scroll-drag-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  color: #ffffff;
+  mix-blend-mode: difference;
+  pointer-events: none;
+  z-index: 9998;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translate3d(-120px, -120px, 0) translate(-50%, -50%) scale(0.85);
+  transition: opacity 0.25s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform, opacity;
+}
+
+.scroll-drag-cursor.is-visible {
+  opacity: 1;
+  transform: translate3d(var(--cx, -120px), var(--cy, -120px), 0) translate(-50%, -50%) scale(1);
+}
+
+.scroll-drag-cursor.is-dragging {
+  transform: translate3d(var(--cx, -120px), var(--cy, -120px), 0) translate(-50%, -50%) scale(0.88);
+  border-color: rgba(255, 255, 255, 0.95);
+}
+
+.scroll-drag-cursor svg {
+  width: 14px;
+  height: 20px;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .scroll-drag-cursor {
+    width: 62px;
+    height: 62px;
+  }
+}
